@@ -63,6 +63,7 @@ erDiagram
 ## Estrutura
 ```
 ├── README.md
+├── IMPORTAR_NO_QLIK_CLOUD.md   importar no Qlik Cloud (checklist completo)
 ├── GUIA_DE_CONSTRUCAO.md       passo a passo no Qlik Sense
 ├── MEDIDAS_E_DIMENSOES.md      medidas base
 ├── PONTOS_DE_ENTREVISTA.md     apresentação do projeto
@@ -76,10 +77,15 @@ erDiagram
 ```
 
 ## Como rodar
-1. Crie um app no Qlik Sense Desktop/Cloud.
-2. Cole `script/load_script.qvs` no Editor de Carga ajustando o caminho do CSV e recarregue.
-3. Importe o tema em `tema/`, crie os master items de `expressoes/MASTER_ITEMS.md`.
-4. Monte as 5 abas seguindo `docs/LAYOUT_ABAS.md` e `GUIA_DE_CONSTRUCAO.md`.
+**Qlik Cloud:** siga [`IMPORTAR_NO_QLIK_CLOUD.md`](IMPORTAR_NO_QLIK_CLOUD.md) —
+criar o app, enviar `dados/ordens_manutencao.csv` como arquivo de dados,
+colar `script/load_script.qvs` (caminho já validado:
+`lib://:DataFiles/ordens_manutencao.csv`), recarregar, criar variáveis e
+master items de `expressoes/MASTER_ITEMS.md` e montar as 5 abas pelo
+checklist do guia.
+
+**Qlik Sense Desktop:** mesmo roteiro, trocando apenas o `FROM` do script
+pela conexão de pasta local onde estiver o CSV.
 
 ## Conceitos demonstrados
 Script de carga e calendário mestre · Set Analysis e variáveis · MTBF/MTTR/backlog/Pareto · tema customizado · drill-down associativo · storytelling executivo para gestão industrial.

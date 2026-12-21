@@ -4,8 +4,8 @@
 /// Dados fictícios para portfólio (inspirados em SAP PM)
 /// ============================================================
 
-SET ThousandSep='.';
-SET DecimalSep=',';
+SET ThousandSep=',';
+SET DecimalSep='.'; // CSV usa ponto decimal (ex.: 6967.58)
 SET MoneyFormat='R$ #.##0,00';
 SET DateFormat='YYYY-MM-DD';
 
@@ -23,9 +23,9 @@ LOAD
     status,
     Date#(data_abertura, 'YYYY-MM-DD')  AS data_abertura,
     Date#(data_fechamento, 'YYYY-MM-DD') AS data_fechamento,
-    horas_parada,
-    horas_reparo,
-    custo_brl,
+    Num#(horas_parada, '#,##0.00', '.', ',') AS horas_parada,
+    Num#(horas_reparo, '#,##0.00', '.', ',') AS horas_reparo,
+    Num#(custo_brl,    '#,##0.00', '.', ',') AS custo_brl,
     equipe,
 
     // Campos calculados
@@ -34,11 +34,16 @@ LOAD
     If(tipo_ordem = 'Corretiva', 1, 0)                   AS flag_corretiva,
     If(tipo_ordem = 'Preventiva', 1, 0)                  AS flag_preventiva,
     If(status = 'Concluída',
-       data_fechamento - data_abertura)                  AS dias_execucao,
-    Year(data_abertura)                                  AS ano,
-    Month(data_abertura)                                 AS mes,
-    Year(data_abertura) & '-' & Num(Month(data_abertura),'00') AS ano_mes
-FROM [lib://Dados/ordens_manutencao.csv]
+       Date#(data_fechamento, 'YYYY-MM-DD')
+         - Date#(data_abertura, 'YYYY-MM-DD'))           AS dias_execucao,
+    Year(Date#(data_abertura, 'YYYY-MM-DD'))             AS ano,
+    Month(Date#(data_abertura, 'YYYY-MM-DD'))            AS mes,
+    Year(Date#(data_abertura, 'YYYY-MM-DD')) & '-'
+      & Num(Month(Date#(data_abertura, 'YYYY-MM-DD')),'00') AS ano_mes
+// Qlik Cloud: arquivo enviado para o espaco do app (arquivo anexado).
+// Espaco compartilhado: lib://<nome-do-espaco>:DataFiles/ordens_manutencao.csv
+// Qlik Sense Desktop: trocar por conexao de pasta, ex.: lib://Dados/...
+FROM [lib://:DataFiles/ordens_manutencao.csv]
 (txt, utf8, embedded labels, delimiter is ',');
 
 // ---------- Calendário mestre (a partir da abertura) ----------
