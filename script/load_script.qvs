@@ -1,0 +1,63 @@
+/// ============================================================
+/// Projeto Qlik Sense — Dashboard de Manutenção Industrial
+/// Autor: Lorenzo Gabriel Almeida Silva
+/// Dados fictícios para portfólio (inspirados em SAP PM)
+/// ============================================================
+
+SET ThousandSep='.';
+SET DecimalSep=',';
+SET MoneyFormat='R$ #.##0,00';
+SET DateFormat='YYYY-MM-DD';
+
+// ---------- Tabela fato: ordens de manutenção ----------
+Ordens:
+LOAD
+    ordem_id,
+    equipamento_id,
+    equipamento,
+    area,
+    planta,
+    tipo_ordem,
+    tipo_falha,
+    prioridade,
+    status,
+    Date#(data_abertura, 'YYYY-MM-DD')  AS data_abertura,
+    Date#(data_fechamento, 'YYYY-MM-DD') AS data_fechamento,
+    horas_parada,
+    horas_reparo,
+    custo_brl,
+    equipe,
+
+    // Campos calculados
+    If(status = 'Concluída', 1, 0)                       AS flag_concluida,
+    If(status <> 'Concluída', 1, 0)                      AS flag_aberta,
+    If(tipo_ordem = 'Corretiva', 1, 0)                   AS flag_corretiva,
+    If(tipo_ordem = 'Preventiva', 1, 0)                  AS flag_preventiva,
+    If(status = 'Concluída',
+       data_fechamento - data_abertura)                  AS dias_execucao,
+    Year(data_abertura)                                  AS ano,
+    Month(data_abertura)                                 AS mes,
+    Year(data_abertura) & '-' & Num(Month(data_abertura),'00') AS ano_mes
+FROM [lib://Dados/ordens_manutencao.csv]
+(txt, utf8, embedded labels, delimiter is ',');
+
+// ---------- Calendário mestre (a partir da abertura) ----------
+TempDatas:
+LOAD
+    Min(data_abertura) AS min_data,
+    Max(data_abertura) AS max_data
+RESIDENT Ordens;
+
+LET vMinData = Peek('min_data');
+LET vMaxData = Peek('max_data');
+DROP TABLE TempDatas;
+
+Calendario:
+LOAD
+    Date($(vMinData) + IterNo() - 1)          AS data_abertura,
+    Year($(vMinData) + IterNo() - 1)          AS cal_ano,
+    Month($(vMinData) + IterNo() - 1)         AS cal_mes,
+    Week($(vMinData) + IterNo() - 1)          AS cal_semana,
+    WeekDay($(vMinData) + IterNo() - 1)       AS cal_dia_semana
+AUTOGENERATE 1
+WHILE $(vMinData) + IterNo() - 1 <= $(vMaxData);

@@ -1,0 +1,651 @@
+ordem_id,equipamento_id,equipamento,area,planta,tipo_ordem,tipo_falha,prioridade,status,data_abertura,data_fechamento,horas_parada,horas_reparo,custo_brl,equipe
+OM-100001,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Motor,Alta,Concluída,2025-05-21,2025-05-29,2.19,7.77,6967.58,Terceirizada
+OM-100002,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-04-22,2025-05-02,2.09,4.08,27409.23,Terceirizada
+OM-100003,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Correia,Média,Concluída,2025-05-23,2025-05-28,10.45,16.19,1087.25,Equipe Elétrica
+OM-100004,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Inspeção,—,Média,Concluída,2025-06-22,2025-06-27,0,3.35,486.19,Equipe Instrumentação
+OM-100005,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Lubrificação,Baixa,Concluída,2025-08-24,2025-08-28,5.11,6.2,43811.72,Equipe Instrumentação
+OM-100006,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Sensor,Alta,Concluída,2025-02-05,2025-02-08,0.78,8.67,10873.1,Terceirizada
+OM-100007,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Baixa,Concluída,2025-07-06,2025-07-17,0.65,6.18,3035.58,Equipe Mecânica
+OM-100008,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Concluída,2025-10-01,2025-10-11,2.92,6.27,1558.2,Equipe Elétrica
+OM-100009,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Estrutura,Alta,Concluída,2025-01-29,2025-01-30,2.06,5.57,2218.83,Equipe Instrumentação
+OM-100010,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Alta,Concluída,2025-07-22,2025-07-24,3.54,5.11,5249.96,Equipe Instrumentação
+OM-100011,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-10-26,2025-11-03,1.6,9.58,1988.77,Equipe Mecânica
+OM-100012,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Lubrificação,Média,Concluída,2025-02-26,2025-03-04,1.5,6.47,7871.2,Terceirizada
+OM-100013,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Motor,Média,Concluída,2025-10-11,2025-10-19,12.33,17.94,1307.46,Equipe Instrumentação
+OM-100014,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Sensor,Alta,Concluída,2025-03-22,2025-04-03,4.13,11.92,42958.66,Equipe Mecânica
+OM-100015,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Aguardando material,2025-11-24,,2.44,,1476.86,Equipe Mecânica
+OM-100016,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Sensor,Baixa,Concluída,2025-01-10,2025-01-13,1.21,3.51,16843.75,Equipe Mecânica
+OM-100017,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-02-05,2025-02-15,3.91,5.35,4401.84,Equipe Elétrica
+OM-100018,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Baixa,Em andamento,2025-11-07,,3.86,,7452.63,Equipe Elétrica
+OM-100019,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Elétrica,Alta,Aguardando parada,2025-12-10,,3.3,,40562.94,Equipe Elétrica
+OM-100020,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Vazamento,Baixa,Concluída,2025-01-11,2025-01-22,5.82,6.37,10971.07,Equipe Mecânica
+OM-100021,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Vazamento,Alta,Concluída,2025-01-17,2025-01-24,12.28,14.87,3931.89,Equipe Elétrica
+OM-100022,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Média,Concluída,2025-10-20,2025-10-27,0,2.32,1813.39,Equipe Elétrica
+OM-100023,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Rolamento,Alta,Concluída,2025-08-09,2025-08-19,3.12,8.67,18970.72,Equipe Mecânica
+OM-100024,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Alta,Concluída,2025-02-25,2025-03-03,0.99,4.85,1764.61,Equipe Instrumentação
+OM-100025,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Baixa,Concluída,2025-02-08,2025-02-18,4.01,5.24,38871.63,Equipe Mecânica
+OM-100026,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Inspeção,—,Média,Concluída,2025-05-02,2025-05-05,0,4.14,665.67,Equipe Mecânica
+OM-100027,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-07-19,2025-07-30,2.35,4.99,35455.92,Terceirizada
+OM-100028,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Desalinhamento,Alta,Concluída,2025-04-22,2025-04-27,21.29,22.25,26399.77,Equipe Mecânica
+OM-100029,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Alta,Concluída,2025-09-29,2025-10-01,0.63,1.73,7698.0,Equipe Mecânica
+OM-100030,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preditiva,—,Baixa,Concluída,2025-07-26,2025-07-29,0,7.18,535.68,Equipe Mecânica
+OM-100031,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Sensor,Alta,Aguardando material,2025-12-03,,5.5,,14783.55,Equipe Instrumentação
+OM-100032,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Estrutura,Alta,Concluída,2025-03-09,2025-03-10,7.18,14.65,14059.87,Terceirizada
+OM-100033,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Inspeção,—,Alta,Concluída,2025-02-21,2025-02-25,0,2.1,405.13,Equipe Instrumentação
+OM-100034,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-05-06,2025-05-15,3.27,9.05,7772.41,Equipe Mecânica
+OM-100035,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preditiva,—,Média,Concluída,2025-06-03,2025-06-05,0,1.28,2808.92,Equipe Mecânica
+OM-100036,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Vazamento,Baixa,Concluída,2025-10-11,2025-10-14,1.51,7.39,13253.63,Equipe Instrumentação
+OM-100037,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Média,Concluída,2025-01-27,2025-01-27,0.37,2.95,3561.53,Equipe Elétrica
+OM-100038,EQ-011,Britador Primário BP-01,Britagem,Planta B,Inspeção,—,Baixa,Concluída,2025-03-24,2025-03-30,0,4.64,2275.45,Equipe Mecânica
+OM-100039,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Desgaste,Alta,Concluída,2025-12-20,2025-12-26,5.23,9.87,37689.1,Equipe Mecânica
+OM-100040,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Vazamento,Baixa,Concluída,2025-01-21,2025-01-26,14.25,19.75,10085.38,Terceirizada
+OM-100041,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Alta,Concluída,2025-05-02,2025-05-08,3.46,10.04,7816.79,Equipe Elétrica
+OM-100042,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Alta,Concluída,2025-07-30,2025-08-11,0,6.98,2446.26,Equipe Instrumentação
+OM-100043,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-02-25,2025-02-28,1.53,5.56,598.18,Equipe Instrumentação
+OM-100044,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preditiva,—,Média,Concluída,2025-04-27,2025-05-03,0,5.45,824.19,Equipe Instrumentação
+OM-100045,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Desalinhamento,Alta,Concluída,2025-05-23,2025-05-23,3.1,6.08,23315.73,Equipe Instrumentação
+OM-100046,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-05-16,2025-05-28,0.15,3.24,4893.6,Terceirizada
+OM-100047,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Inspeção,—,Alta,Concluída,2025-03-01,2025-03-05,0,4.82,1278.55,Terceirizada
+OM-100048,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-10-03,2025-10-06,2.75,8.78,7540.03,Terceirizada
+OM-100049,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Inspeção,—,Baixa,Concluída,2025-06-19,2025-06-20,0,5.48,1944.84,Equipe Instrumentação
+OM-100050,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-07-29,2025-08-04,2.87,4.32,31616.61,Terceirizada
+OM-100051,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-03-31,2025-03-31,2.46,7.07,2617.31,Equipe Instrumentação
+OM-100052,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-10-24,2025-10-27,6.1,9.92,15043.42,Terceirizada
+OM-100053,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Baixa,Concluída,2025-03-28,2025-04-07,0,2.63,2044.78,Equipe Instrumentação
+OM-100054,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preditiva,—,Alta,Concluída,2025-05-01,2025-05-04,0,2.18,2083.83,Equipe Mecânica
+OM-100055,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-09-01,2025-09-11,6.17,9.78,34767.23,Equipe Elétrica
+OM-100056,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-09-11,2025-09-23,1.6,7.26,1436.3,Terceirizada
+OM-100057,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Motor,Média,Aguardando material,2025-12-23,,4.25,,25437.34,Equipe Elétrica
+OM-100058,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-09-29,2025-10-06,3.95,11.58,4884.98,Terceirizada
+OM-100059,EQ-014,Transformador TR-01,Elétrica,Planta C,Inspeção,—,Média,Concluída,2025-08-17,2025-08-24,0,6.08,2712.18,Equipe Instrumentação
+OM-100060,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Vazamento,Baixa,Concluída,2025-11-23,2025-11-24,9.21,11.77,23841.45,Equipe Instrumentação
+OM-100061,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Correia,Alta,Concluída,2025-06-13,2025-06-24,13.91,16.14,4361.53,Equipe Elétrica
+OM-100062,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Vazamento,Baixa,Concluída,2025-06-19,2025-06-25,5.19,11.94,19177.22,Equipe Mecânica
+OM-100063,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Média,Concluída,2025-10-22,2025-10-27,0,0.54,1265.07,Terceirizada
+OM-100064,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Baixa,Concluída,2025-08-03,2025-08-15,0,6.01,1707.02,Equipe Elétrica
+OM-100065,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Lubrificação,Alta,Concluída,2025-08-12,2025-08-19,4.49,10.42,17987.49,Equipe Mecânica
+OM-100066,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Lubrificação,Alta,Concluída,2025-10-16,2025-10-23,7.03,8.55,4510.48,Equipe Mecânica
+OM-100067,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Lubrificação,Média,Concluída,2025-04-19,2025-04-25,4.14,6.73,15717.52,Equipe Mecânica
+OM-100068,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Vazamento,Baixa,Concluída,2025-10-04,2025-10-16,0.82,6.2,42874.85,Equipe Mecânica
+OM-100069,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Correia,Baixa,Concluída,2025-05-07,2025-05-14,1.83,4.12,1700.8,Equipe Mecânica
+OM-100070,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Inspeção,—,Baixa,Concluída,2025-08-27,2025-08-29,0,6.25,2158.5,Equipe Mecânica
+OM-100071,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Baixa,Concluída,2025-06-09,2025-06-13,0,0.69,502.68,Terceirizada
+OM-100072,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Inspeção,—,Alta,Concluída,2025-04-12,2025-04-22,0,5.68,412.79,Equipe Mecânica
+OM-100073,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Baixa,Aguardando material,2025-12-17,,3.22,,6430.95,Equipe Mecânica
+OM-100074,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-12-05,2025-12-11,0.28,0.87,5286.08,Equipe Mecânica
+OM-100075,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Inspeção,—,Média,Em andamento,2025-11-22,,0,,2180.46,Equipe Elétrica
+OM-100076,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-11-30,2025-12-07,2.46,8.77,7381.06,Equipe Instrumentação
+OM-100077,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preditiva,—,Média,Concluída,2025-02-14,2025-02-26,0,3.88,981.0,Terceirizada
+OM-100078,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Sensor,Baixa,Concluída,2025-06-16,2025-06-25,1.7,4.75,10175.7,Equipe Instrumentação
+OM-100079,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-04-08,2025-04-11,1.04,5.7,32627.3,Terceirizada
+OM-100080,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-08-18,2025-08-29,3.17,5.33,1016.51,Equipe Instrumentação
+OM-100081,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-08-31,2025-09-08,2.21,10.18,2946.93,Equipe Instrumentação
+OM-100082,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-06-06,2025-06-07,1.01,2.95,1229.05,Equipe Elétrica
+OM-100083,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Desalinhamento,Alta,Concluída,2025-09-05,2025-09-06,2.44,7.42,26859.74,Equipe Instrumentação
+OM-100084,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Sensor,Baixa,Concluída,2025-06-04,2025-06-04,0.59,1.43,24408.77,Equipe Instrumentação
+OM-100085,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Alta,Em andamento,2025-11-23,,0,,487.25,Equipe Instrumentação
+OM-100086,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Alta,Concluída,2025-06-24,2025-07-01,0.74,8.3,695.6,Equipe Mecânica
+OM-100087,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-10-23,2025-11-01,2.52,4.14,712.79,Equipe Mecânica
+OM-100088,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Vazamento,Média,Concluída,2025-08-02,2025-08-08,6.09,12.41,35750.74,Terceirizada
+OM-100089,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preditiva,—,Baixa,Concluída,2025-08-08,2025-08-17,0,5.16,1055.06,Equipe Mecânica
+OM-100090,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Vazamento,Alta,Concluída,2025-04-19,2025-04-20,2.34,4.14,4388.49,Equipe Mecânica
+OM-100091,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-11-01,2025-11-05,1.88,4.54,551.33,Terceirizada
+OM-100092,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-05-16,2025-05-19,3.15,8.61,5112.95,Equipe Mecânica
+OM-100093,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Motor,Média,Concluída,2025-03-18,2025-03-30,14.84,15.79,37337.1,Equipe Instrumentação
+OM-100094,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Alta,Concluída,2025-12-19,2025-12-26,7.72,12.27,42466.29,Equipe Mecânica
+OM-100095,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Vazamento,Baixa,Concluída,2025-06-15,2025-06-24,6.05,13.76,1943.23,Equipe Mecânica
+OM-100096,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-05-18,2025-05-26,2.3,4.11,6175.94,Terceirizada
+OM-100097,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Motor,Média,Concluída,2025-10-27,2025-11-02,3.93,7.96,36789.63,Equipe Instrumentação
+OM-100098,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Sensor,Baixa,Concluída,2025-03-24,2025-03-30,2.9,8.37,31460.38,Equipe Mecânica
+OM-100099,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Lubrificação,Baixa,Concluída,2025-05-10,2025-05-10,2.84,9.83,43682.16,Terceirizada
+OM-100100,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Elétrica,Média,Concluída,2025-09-23,2025-09-26,3.19,9.39,34234.79,Equipe Elétrica
+OM-100101,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Desgaste,Alta,Em andamento,2025-12-24,,1.28,,43813.09,Equipe Elétrica
+OM-100102,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Média,Concluída,2025-10-10,2025-10-11,1.63,8.44,2030.2,Equipe Mecânica
+OM-100103,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preditiva,—,Média,Concluída,2025-09-13,2025-09-24,0,2.69,2811.43,Terceirizada
+OM-100104,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Baixa,Concluída,2025-08-30,2025-09-08,0.97,4.35,4544.74,Equipe Elétrica
+OM-100105,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Sensor,Baixa,Concluída,2025-08-01,2025-08-05,2.99,9.64,35617.11,Equipe Instrumentação
+OM-100106,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Média,Em andamento,2025-12-04,,3.46,,3738.41,Equipe Instrumentação
+OM-100107,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Alta,Concluída,2025-10-06,2025-10-17,1.51,8.53,7482.96,Terceirizada
+OM-100108,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preditiva,—,Média,Concluída,2025-07-30,2025-08-10,0,6.09,322.21,Terceirizada
+OM-100109,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-11-30,2025-12-09,1.98,6.25,585.05,Equipe Mecânica
+OM-100110,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Alta,Concluída,2025-02-21,2025-03-04,0,3.93,1672.66,Terceirizada
+OM-100111,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Baixa,Concluída,2025-03-21,2025-03-30,0.3,2.79,6317.74,Terceirizada
+OM-100112,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Lubrificação,Baixa,Concluída,2025-06-18,2025-06-28,11.98,19.64,38782.92,Terceirizada
+OM-100113,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Baixa,Concluída,2025-11-13,2025-11-16,0.94,3.6,5569.88,Equipe Mecânica
+OM-100114,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Inspeção,—,Média,Aguardando parada,2025-11-21,,0,,2643.22,Equipe Elétrica
+OM-100115,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Sensor,Alta,Concluída,2025-01-15,2025-01-21,0.78,3.97,35989.54,Equipe Elétrica
+OM-100116,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Lubrificação,Média,Concluída,2025-12-16,2025-12-19,1.62,6.77,4290.4,Equipe Elétrica
+OM-100117,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-05-11,2025-05-18,1.84,9.08,5434.67,Equipe Elétrica
+OM-100118,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Lubrificação,Média,Concluída,2025-06-26,2025-07-03,26.87,32.55,14022.62,Equipe Elétrica
+OM-100119,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preditiva,—,Média,Concluída,2025-02-24,2025-03-05,0,4.79,864.18,Equipe Instrumentação
+OM-100120,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Inspeção,—,Baixa,Em andamento,2025-12-04,,0,,968.55,Equipe Mecânica
+OM-100121,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Baixa,Concluída,2025-09-12,2025-09-15,3.33,9.65,7252.6,Equipe Instrumentação
+OM-100122,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-11-14,2025-11-16,2.71,8.15,5851.15,Equipe Mecânica
+OM-100123,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Alta,Concluída,2025-01-21,2025-02-01,1.24,6.09,3694.34,Equipe Mecânica
+OM-100124,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-08-01,2025-08-06,1.66,8.73,6641.46,Equipe Instrumentação
+OM-100125,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Estrutura,Alta,Concluída,2025-09-04,2025-09-11,21.04,27.57,13845.25,Equipe Elétrica
+OM-100126,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Média,Aguardando parada,2025-12-13,,0,,2088.34,Equipe Instrumentação
+OM-100127,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-01-08,2025-01-19,1.06,4.32,1251.63,Equipe Instrumentação
+OM-100128,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Rolamento,Média,Concluída,2025-11-23,2025-12-01,1.19,6.34,11134.93,Equipe Elétrica
+OM-100129,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Lubrificação,Alta,Concluída,2025-08-26,2025-08-26,14.91,16.29,14156.81,Equipe Instrumentação
+OM-100130,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-05-01,2025-05-12,13.6,16.88,6796.35,Terceirizada
+OM-100131,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Concluída,2025-03-21,2025-03-30,3.54,10.29,5342.9,Equipe Instrumentação
+OM-100132,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-04-22,2025-04-23,1.77,8.69,7619.27,Equipe Instrumentação
+OM-100133,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Inspeção,—,Média,Concluída,2025-11-27,2025-11-28,0,2.57,369.54,Equipe Mecânica
+OM-100134,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Estrutura,Alta,Aguardando material,2025-11-24,,21.76,,3035.57,Equipe Elétrica
+OM-100135,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Média,Concluída,2025-02-05,2025-02-08,3.32,8.22,4567.4,Equipe Elétrica
+OM-100136,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Baixa,Concluída,2025-01-02,2025-01-04,0,7.88,976.37,Equipe Instrumentação
+OM-100137,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Vazamento,Alta,Concluída,2025-12-05,2025-12-05,1.35,6.27,16634.31,Equipe Instrumentação
+OM-100138,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-08-04,2025-08-09,4.98,8.84,33758.41,Equipe Mecânica
+OM-100139,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Média,Concluída,2025-11-11,2025-11-15,2.91,8.35,7297.39,Equipe Mecânica
+OM-100140,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Inspeção,—,Média,Concluída,2025-07-25,2025-08-05,0,1.31,1393.57,Equipe Mecânica
+OM-100141,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Desgaste,Média,Concluída,2025-11-08,2025-11-13,0.91,5.52,12955.71,Equipe Instrumentação
+OM-100142,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-08-09,2025-08-19,0.4,7.3,5703.7,Equipe Elétrica
+OM-100143,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Alta,Concluída,2025-04-27,2025-05-08,1.66,5.15,6671.13,Equipe Instrumentação
+OM-100144,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Elétrica,Alta,Concluída,2025-05-11,2025-05-12,3.31,4.31,7546.64,Terceirizada
+OM-100145,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-07-10,2025-07-18,3.25,8.15,4584.05,Equipe Instrumentação
+OM-100146,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Lubrificação,Alta,Concluída,2025-07-01,2025-07-12,12.91,19.92,42397.94,Equipe Instrumentação
+OM-100147,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Elétrica,Média,Concluída,2025-02-23,2025-02-24,5.68,7.86,10203.06,Equipe Instrumentação
+OM-100148,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-10-21,2025-11-02,0.9,5.61,3604.17,Equipe Mecânica
+OM-100149,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Inspeção,—,Média,Concluída,2025-12-22,2026-01-03,0,2.55,281.07,Equipe Instrumentação
+OM-100150,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Correia,Alta,Concluída,2025-03-15,2025-03-15,5.51,11.57,18514.67,Equipe Elétrica
+OM-100151,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Estrutura,Baixa,Concluída,2025-06-24,2025-07-03,1.53,7.86,14574.37,Equipe Mecânica
+OM-100152,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Motor,Média,Concluída,2025-03-22,2025-04-01,8.93,11.47,2999.5,Terceirizada
+OM-100153,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Estrutura,Baixa,Concluída,2025-05-20,2025-05-24,1.96,5.68,23445.71,Terceirizada
+OM-100154,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Média,Concluída,2025-01-24,2025-01-27,0.88,1.79,7880.23,Equipe Elétrica
+OM-100155,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Elétrica,Alta,Concluída,2025-05-11,2025-05-13,2.55,8.65,6103.31,Terceirizada
+OM-100156,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Baixa,Concluída,2025-09-14,2025-09-20,2.23,5.39,5443.97,Equipe Mecânica
+OM-100157,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Desgaste,Média,Concluída,2025-02-09,2025-02-19,12.39,15.92,26248.55,Equipe Instrumentação
+OM-100158,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Elétrica,Alta,Concluída,2025-06-16,2025-06-21,1.63,8.37,42684.55,Terceirizada
+OM-100159,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Lubrificação,Média,Concluída,2025-08-12,2025-08-23,5.83,12.86,23959.14,Equipe Elétrica
+OM-100160,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-02-09,2025-02-21,2.04,6.36,1178.01,Equipe Instrumentação
+OM-100161,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Alta,Concluída,2025-11-27,2025-11-30,0,1.6,861.55,Equipe Elétrica
+OM-100162,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-02-08,2025-02-20,0.71,4.92,6250.93,Terceirizada
+OM-100163,EQ-011,Britador Primário BP-01,Britagem,Planta B,Inspeção,—,Baixa,Concluída,2025-10-17,2025-10-22,0,7.9,2000.38,Equipe Instrumentação
+OM-100164,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Sensor,Baixa,Concluída,2025-08-29,2025-09-03,4.0,8.94,14184.66,Equipe Mecânica
+OM-100165,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Baixa,Concluída,2025-01-20,2025-01-21,0.23,1.31,6704.06,Terceirizada
+OM-100166,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-01-22,2025-01-27,1.8,7.19,6535.58,Terceirizada
+OM-100167,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Estrutura,Baixa,Concluída,2025-02-01,2025-02-02,4.09,11.96,36644.73,Equipe Elétrica
+OM-100168,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Desgaste,Média,Concluída,2025-08-13,2025-08-18,28.75,30.44,23963.83,Terceirizada
+OM-100169,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Média,Aguardando material,2025-12-14,,0.21,,5157.83,Equipe Mecânica
+OM-100170,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Desgaste,Alta,Em andamento,2025-12-14,,2.51,,32789.03,Equipe Instrumentação
+OM-100171,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-03-14,2025-03-24,3.67,9.09,2688.78,Equipe Elétrica
+OM-100172,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Concluída,2025-02-13,2025-02-15,1.24,7.68,3200.43,Equipe Mecânica
+OM-100173,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-09-18,2025-09-21,1.45,3.3,3092.0,Terceirizada
+OM-100174,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Motor,Baixa,Concluída,2025-03-12,2025-03-20,1.51,5.82,13874.01,Equipe Mecânica
+OM-100175,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Correia,Baixa,Concluída,2025-11-13,2025-11-25,5.96,12.7,7617.97,Equipe Elétrica
+OM-100176,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-07-30,2025-08-11,3.22,8.3,32605.69,Terceirizada
+OM-100177,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-06-08,2025-06-11,3.86,11.14,6339.65,Terceirizada
+OM-100178,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-07-15,2025-07-18,2.01,3.73,3523.69,Equipe Elétrica
+OM-100179,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Motor,Baixa,Em andamento,2025-11-25,,12.93,,25310.7,Equipe Mecânica
+OM-100180,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Correia,Alta,Concluída,2025-03-24,2025-03-25,2.41,9.14,40814.53,Terceirizada
+OM-100181,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Estrutura,Média,Concluída,2025-01-14,2025-01-15,3.72,5.99,18323.27,Equipe Elétrica
+OM-100182,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Correia,Média,Concluída,2025-02-20,2025-02-24,11.46,12.99,29528.26,Equipe Elétrica
+OM-100183,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Alta,Concluída,2025-08-18,2025-08-21,2.46,3.1,7275.1,Terceirizada
+OM-100184,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-05-02,2025-05-14,1.2,4.85,667.67,Terceirizada
+OM-100185,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Desalinhamento,Alta,Concluída,2025-09-13,2025-09-24,5.95,10.76,1526.44,Equipe Instrumentação
+OM-100186,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Motor,Alta,Concluída,2025-06-30,2025-07-05,2.15,6.58,19212.29,Equipe Mecânica
+OM-100187,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preditiva,—,Baixa,Concluída,2025-01-23,2025-01-27,0,7.86,1979.88,Equipe Mecânica
+OM-100188,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-06-26,2025-07-05,0.96,2.24,5359.7,Equipe Instrumentação
+OM-100189,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-10-07,2025-10-14,2.98,10.84,29211.57,Equipe Elétrica
+OM-100190,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Vazamento,Média,Concluída,2025-08-23,2025-08-28,0.73,7.87,9710.32,Terceirizada
+OM-100191,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Concluída,2025-05-10,2025-05-22,0.15,2.8,5281.13,Equipe Instrumentação
+OM-100192,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Elétrica,Média,Concluída,2025-07-08,2025-07-14,3.95,11.16,18480.96,Equipe Elétrica
+OM-100193,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Média,Concluída,2025-07-08,2025-07-19,3.7,10.21,4298.42,Equipe Mecânica
+OM-100194,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-04-03,2025-04-13,2.18,3.28,2773.33,Equipe Instrumentação
+OM-100195,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Média,Concluída,2025-08-07,2025-08-18,0.67,4.52,3718.09,Terceirizada
+OM-100196,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Baixa,Concluída,2025-01-30,2025-02-11,0.3,3.52,5208.85,Equipe Elétrica
+OM-100197,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Motor,Alta,Aguardando parada,2025-11-08,,9.62,,2338.11,Equipe Instrumentação
+OM-100198,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Elétrica,Média,Concluída,2025-10-18,2025-10-23,0.7,8.32,7581.97,Equipe Mecânica
+OM-100199,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Vazamento,Baixa,Concluída,2025-07-07,2025-07-07,3.55,11.25,29510.58,Equipe Elétrica
+OM-100200,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-10-15,2025-10-18,0.47,6.25,6267.23,Equipe Instrumentação
+OM-100201,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Média,Concluída,2025-09-09,2025-09-10,0,1.52,760.5,Equipe Elétrica
+OM-100202,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Média,Concluída,2025-02-14,2025-02-24,3.24,11.14,7750.22,Equipe Mecânica
+OM-100203,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Alta,Concluída,2025-06-03,2025-06-13,3.41,10.86,5780.93,Equipe Instrumentação
+OM-100204,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-04-13,2025-04-21,9.92,10.62,11263.74,Equipe Instrumentação
+OM-100205,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preditiva,—,Média,Concluída,2025-10-10,2025-10-11,0,7.13,563.36,Terceirizada
+OM-100206,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-09-27,2025-09-29,1.64,6.45,3452.64,Equipe Mecânica
+OM-100207,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-09-22,2025-10-02,1.38,7.73,7060.29,Equipe Elétrica
+OM-100208,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Baixa,Concluída,2025-08-10,2025-08-11,0,7.01,1608.02,Equipe Elétrica
+OM-100209,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Desalinhamento,Média,Concluída,2025-06-15,2025-06-16,16.88,24.09,10765.79,Equipe Elétrica
+OM-100210,EQ-011,Britador Primário BP-01,Britagem,Planta B,Inspeção,—,Alta,Concluída,2025-05-21,2025-05-29,0,2.77,550.48,Equipe Elétrica
+OM-100211,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Inspeção,—,Média,Concluída,2025-03-20,2025-03-29,0,5.18,679.36,Equipe Mecânica
+OM-100212,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Média,Concluída,2025-02-11,2025-02-20,0,5.31,327.29,Equipe Elétrica
+OM-100213,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Aguardando parada,2025-11-13,,0.12,,7145.28,Equipe Instrumentação
+OM-100214,EQ-011,Britador Primário BP-01,Britagem,Planta B,Inspeção,—,Média,Concluída,2025-09-05,2025-09-11,0,6.56,885.66,Terceirizada
+OM-100215,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-03-22,2025-03-31,1.76,3.79,4028.73,Equipe Instrumentação
+OM-100216,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Concluída,2025-06-26,2025-07-04,3.9,7.18,1306.9,Equipe Instrumentação
+OM-100217,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-05-17,2025-05-23,1.8,2.68,1384.76,Terceirizada
+OM-100218,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Inspeção,—,Média,Concluída,2025-03-23,2025-04-03,0,7.5,2477.74,Equipe Elétrica
+OM-100219,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-09-21,2025-09-27,4.27,4.94,39655.14,Terceirizada
+OM-100220,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Desgaste,Baixa,Concluída,2025-06-30,2025-07-10,0.8,7.92,13235.95,Terceirizada
+OM-100221,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Média,Concluída,2025-02-25,2025-03-09,1.72,7.68,7094.91,Equipe Instrumentação
+OM-100222,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Sensor,Média,Concluída,2025-10-19,2025-10-27,5.45,6.5,16823.55,Equipe Instrumentação
+OM-100223,EQ-014,Transformador TR-01,Elétrica,Planta C,Inspeção,—,Alta,Aguardando material,2025-12-15,,0,,532.67,Terceirizada
+OM-100224,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-06-23,2025-07-02,2.23,3.81,3115.17,Terceirizada
+OM-100225,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-01-20,2025-01-22,1.38,5.77,15520.4,Equipe Elétrica
+OM-100226,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Inspeção,—,Média,Concluída,2025-06-13,2025-06-24,0,7.93,655.01,Equipe Instrumentação
+OM-100227,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preditiva,—,Alta,Concluída,2025-09-30,2025-10-07,0,4.72,1571.57,Equipe Instrumentação
+OM-100228,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-08-02,2025-08-13,2.33,8.27,6435.01,Equipe Mecânica
+OM-100229,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Aguardando material,2025-12-02,,2.31,,5854.78,Terceirizada
+OM-100230,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Alta,Em andamento,2025-11-14,,0.59,,5541.6,Equipe Mecânica
+OM-100231,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Vazamento,Baixa,Concluída,2025-06-10,2025-06-22,3.76,7.34,19052.84,Terceirizada
+OM-100232,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Média,Concluída,2025-02-01,2025-02-09,0,4.39,2176.17,Terceirizada
+OM-100233,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-03-30,2025-04-11,4.19,7.35,24364.22,Equipe Instrumentação
+OM-100234,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Concluída,2025-05-07,2025-05-11,1.12,8.68,2598.44,Equipe Elétrica
+OM-100235,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-06-12,2025-06-23,1.92,9.43,4615.75,Equipe Instrumentação
+OM-100236,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-10-06,2025-10-18,1.52,8.16,7847.24,Equipe Instrumentação
+OM-100237,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Sensor,Alta,Concluída,2025-02-10,2025-02-13,3.05,9.16,20353.02,Equipe Instrumentação
+OM-100238,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Alta,Concluída,2025-05-20,2025-05-23,0.55,5.45,5040.71,Equipe Elétrica
+OM-100239,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Motor,Alta,Concluída,2025-02-21,2025-02-23,3.7,9.31,32507.23,Equipe Elétrica
+OM-100240,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-09-01,2025-09-06,1.91,9.64,1835.81,Equipe Mecânica
+OM-100241,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Alta,Aguardando material,2025-11-30,,0.93,,5987.89,Equipe Elétrica
+OM-100242,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preditiva,—,Média,Concluída,2025-04-01,2025-04-07,0,0.77,2814.98,Equipe Elétrica
+OM-100243,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Média,Concluída,2025-05-29,2025-05-30,3.51,8.27,371.36,Equipe Instrumentação
+OM-100244,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Inspeção,—,Baixa,Concluída,2025-10-06,2025-10-08,0,7.17,1668.09,Terceirizada
+OM-100245,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Sensor,Baixa,Concluída,2025-02-27,2025-02-27,2.91,8.8,33115.47,Equipe Instrumentação
+OM-100246,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Lubrificação,Média,Concluída,2025-12-12,2025-12-20,1.66,8.36,38641.68,Equipe Mecânica
+OM-100247,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-04-05,2025-04-05,3.93,11.45,3976.4,Terceirizada
+OM-100248,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Desgaste,Média,Concluída,2025-05-17,2025-05-27,18.98,19.57,14146.01,Equipe Elétrica
+OM-100249,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-08-27,2025-09-07,1.23,5.5,3421.71,Equipe Mecânica
+OM-100250,EQ-011,Britador Primário BP-01,Britagem,Planta B,Inspeção,—,Média,Concluída,2025-06-01,2025-06-03,0,2.16,1229.12,Equipe Elétrica
+OM-100251,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-11-07,2025-11-15,1.66,5.69,4529.11,Equipe Elétrica
+OM-100252,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Estrutura,Alta,Concluída,2025-11-02,2025-11-11,4.97,6.06,24145.25,Equipe Mecânica
+OM-100253,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Média,Concluída,2025-09-16,2025-09-24,0.81,2.54,4432.28,Equipe Mecânica
+OM-100254,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Elétrica,Alta,Concluída,2025-10-26,2025-11-02,4.53,11.1,40530.91,Terceirizada
+OM-100255,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Média,Concluída,2025-10-14,2025-10-20,1.85,7.77,6513.25,Equipe Mecânica
+OM-100256,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Motor,Alta,Concluída,2025-02-07,2025-02-07,0.78,5.34,16028.18,Terceirizada
+OM-100257,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Lubrificação,Média,Concluída,2025-04-03,2025-04-09,9.29,12.6,34649.58,Terceirizada
+OM-100258,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Motor,Alta,Aguardando material,2025-12-05,,1.36,,38824.67,Terceirizada
+OM-100259,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Sensor,Baixa,Concluída,2025-04-25,2025-05-06,11.3,15.27,34223.13,Terceirizada
+OM-100260,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Sensor,Alta,Concluída,2025-04-28,2025-05-09,2.21,4.12,16100.26,Equipe Mecânica
+OM-100261,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-11-11,2025-11-18,0.96,5.91,818.14,Equipe Mecânica
+OM-100262,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Alta,Concluída,2025-07-25,2025-08-06,1.76,7.92,4456.15,Equipe Elétrica
+OM-100263,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Inspeção,—,Baixa,Concluída,2025-04-30,2025-05-05,0,5.99,2484.2,Equipe Instrumentação
+OM-100264,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Lubrificação,Baixa,Concluída,2025-03-15,2025-03-15,25.98,28.73,23839.3,Equipe Elétrica
+OM-100265,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-10-12,2025-10-22,1.98,9.54,7786.63,Equipe Instrumentação
+OM-100266,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Desalinhamento,Média,Concluída,2025-03-18,2025-03-21,2.64,6.69,8927.45,Equipe Elétrica
+OM-100267,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Média,Concluída,2025-01-30,2025-02-01,2.25,6.93,7751.95,Equipe Elétrica
+OM-100268,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Motor,Alta,Concluída,2025-11-28,2025-12-01,15.82,20.34,38243.3,Equipe Instrumentação
+OM-100269,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-11-05,2025-11-16,3.49,9.7,1748.86,Equipe Elétrica
+OM-100270,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Vazamento,Alta,Concluída,2025-06-20,2025-07-01,2.67,10.2,40977.54,Terceirizada
+OM-100271,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Desalinhamento,Média,Aguardando parada,2025-11-06,,1.87,,41248.59,Equipe Instrumentação
+OM-100272,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Alta,Concluída,2025-11-29,2025-12-06,1.23,8.35,3069.26,Terceirizada
+OM-100273,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Alta,Concluída,2025-04-15,2025-04-24,0,3.6,1237.97,Equipe Elétrica
+OM-100274,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Correia,Média,Concluída,2025-10-27,2025-10-30,5.69,7.66,19256.95,Equipe Elétrica
+OM-100275,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-12-17,2025-12-27,1.03,8.78,6626.26,Terceirizada
+OM-100276,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-06-30,2025-07-08,1.61,3.49,32637.86,Equipe Mecânica
+OM-100277,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Rolamento,Alta,Concluída,2025-02-08,2025-02-18,17.92,21.51,30335.13,Equipe Mecânica
+OM-100278,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Desgaste,Média,Concluída,2025-04-22,2025-05-01,4.73,10.01,17295.47,Terceirizada
+OM-100279,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Sensor,Alta,Concluída,2025-10-10,2025-10-14,3.68,8.2,1539.3,Terceirizada
+OM-100280,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Alta,Concluída,2025-04-02,2025-04-04,0,1.22,499.65,Equipe Elétrica
+OM-100281,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Concluída,2025-07-01,2025-07-07,1.07,4.37,3356.1,Equipe Elétrica
+OM-100282,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Rolamento,Média,Concluída,2025-12-17,2025-12-23,6.86,8.06,38733.29,Terceirizada
+OM-100283,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-12-26,2025-12-31,0.33,5.67,6809.04,Equipe Mecânica
+OM-100284,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Média,Concluída,2025-01-22,2025-01-31,0.92,6.61,7239.8,Equipe Instrumentação
+OM-100285,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Inspeção,—,Alta,Concluída,2025-12-17,2025-12-17,0,4.73,2718.07,Equipe Instrumentação
+OM-100286,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Inspeção,—,Alta,Concluída,2025-10-28,2025-11-03,0,6.66,603.74,Equipe Instrumentação
+OM-100287,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-10-18,2025-10-23,3.34,10.56,3296.51,Equipe Elétrica
+OM-100288,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Alta,Concluída,2025-02-10,2025-02-10,0,7.81,1602.22,Terceirizada
+OM-100289,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preditiva,—,Média,Concluída,2025-06-24,2025-07-03,0,5.1,1894.47,Equipe Instrumentação
+OM-100290,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-08-19,2025-08-25,1.96,9.52,3039.75,Terceirizada
+OM-100291,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-06-01,2025-06-03,3.19,4.31,5790.94,Equipe Elétrica
+OM-100292,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Sensor,Média,Concluída,2025-07-04,2025-07-16,1.18,5.02,1029.63,Equipe Mecânica
+OM-100293,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Lubrificação,Média,Concluída,2025-08-09,2025-08-10,4.07,5.34,25319.51,Equipe Mecânica
+OM-100294,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Alta,Concluída,2025-06-16,2025-06-28,3.45,7.05,395.02,Equipe Elétrica
+OM-100295,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Em andamento,2025-12-17,,0.68,,2370.68,Terceirizada
+OM-100296,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Motor,Baixa,Concluída,2025-08-11,2025-08-14,2.44,5.65,14049.05,Terceirizada
+OM-100297,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Concluída,2025-08-23,2025-08-28,0.43,8.05,2645.87,Terceirizada
+OM-100298,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Baixa,Concluída,2025-08-14,2025-08-24,0,6.62,1137.26,Equipe Elétrica
+OM-100299,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Lubrificação,Baixa,Concluída,2025-12-22,2025-12-26,4.41,12.18,8651.57,Terceirizada
+OM-100300,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Concluída,2025-06-16,2025-06-17,1.5,4.95,6587.01,Equipe Elétrica
+OM-100301,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Inspeção,—,Média,Concluída,2025-04-03,2025-04-14,0,4.63,2108.8,Equipe Elétrica
+OM-100302,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Alta,Concluída,2025-12-21,2025-12-28,3.28,6.85,6426.56,Equipe Instrumentação
+OM-100303,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Motor,Média,Concluída,2025-03-20,2025-03-29,8.04,11.91,35677.19,Terceirizada
+OM-100304,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Média,Em andamento,2025-12-21,,2.17,,6388.55,Equipe Mecânica
+OM-100305,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Alta,Aguardando parada,2025-12-03,,1.42,,5281.9,Terceirizada
+OM-100306,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Vazamento,Baixa,Concluída,2025-08-09,2025-08-17,1.17,5.5,5158.41,Equipe Elétrica
+OM-100307,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Média,Concluída,2025-08-26,2025-08-26,9.38,11.01,26815.68,Equipe Mecânica
+OM-100308,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Correia,Média,Concluída,2025-02-13,2025-02-18,1.24,4.35,42377.89,Equipe Elétrica
+OM-100309,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Média,Concluída,2025-09-01,2025-09-02,0.39,4.28,5859.35,Equipe Mecânica
+OM-100310,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-01-12,2025-01-14,3.4,8.98,5289.37,Equipe Elétrica
+OM-100311,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-03-23,2025-03-29,2.91,5.15,19645.53,Equipe Elétrica
+OM-100312,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-08-10,2025-08-17,1.58,8.7,5977.89,Terceirizada
+OM-100313,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Motor,Baixa,Concluída,2025-04-20,2025-05-02,1.88,6.71,34052.79,Equipe Elétrica
+OM-100314,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Elétrica,Média,Concluída,2025-08-23,2025-09-02,1.23,5.69,30445.0,Terceirizada
+OM-100315,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Desgaste,Baixa,Concluída,2025-02-28,2025-03-10,3.07,4.86,38171.89,Equipe Instrumentação
+OM-100316,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Alta,Concluída,2025-02-13,2025-02-14,2.69,4.98,2711.53,Equipe Instrumentação
+OM-100317,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Lubrificação,Baixa,Concluída,2025-07-18,2025-07-25,3.75,7.42,6893.73,Equipe Elétrica
+OM-100318,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Elétrica,Alta,Concluída,2025-05-28,2025-06-02,1.41,6.56,14704.44,Terceirizada
+OM-100319,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Elétrica,Média,Concluída,2025-07-16,2025-07-23,20.42,23.99,23140.36,Terceirizada
+OM-100320,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Sensor,Baixa,Concluída,2025-10-17,2025-10-20,0.69,1.44,34438.7,Equipe Instrumentação
+OM-100321,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-10-17,2025-10-18,2.97,7.59,6197.58,Equipe Mecânica
+OM-100322,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Baixa,Concluída,2025-07-07,2025-07-14,2.17,8.37,6127.25,Equipe Elétrica
+OM-100323,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Elétrica,Média,Concluída,2025-12-01,2025-12-02,2.62,5.09,44969.62,Equipe Mecânica
+OM-100324,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Baixa,Concluída,2025-04-18,2025-04-23,0,4.91,2469.97,Terceirizada
+OM-100325,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-04-16,2025-04-24,3.25,8.03,6501.89,Equipe Elétrica
+OM-100326,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Inspeção,—,Baixa,Concluída,2025-05-30,2025-06-07,0,2.51,1010.13,Equipe Mecânica
+OM-100327,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Inspeção,—,Alta,Concluída,2025-07-30,2025-08-09,0,7.94,2772.55,Equipe Elétrica
+OM-100328,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Lubrificação,Baixa,Concluída,2025-06-14,2025-06-23,11.08,15.25,34457.13,Equipe Instrumentação
+OM-100329,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Motor,Média,Concluída,2025-08-20,2025-08-31,0.97,4.49,35921.26,Equipe Instrumentação
+OM-100330,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Inspeção,—,Alta,Concluída,2025-06-17,2025-06-28,0,7.02,1829.48,Terceirizada
+OM-100331,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-07-03,2025-07-09,3.4,6.88,6426.72,Terceirizada
+OM-100332,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Desgaste,Média,Concluída,2025-05-26,2025-06-07,2.97,9.86,26344.67,Equipe Mecânica
+OM-100333,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Correia,Média,Concluída,2025-08-24,2025-08-24,0.6,4.41,41880.93,Equipe Elétrica
+OM-100334,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Alta,Concluída,2025-11-29,2025-12-03,0,7.5,645.14,Equipe Instrumentação
+OM-100335,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Sensor,Baixa,Aguardando parada,2025-12-07,,1.59,,18318.3,Equipe Elétrica
+OM-100336,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-12-27,2025-12-30,0.0,1.5,3971.41,Terceirizada
+OM-100337,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Lubrificação,Alta,Concluída,2025-06-25,2025-07-02,10.69,16.4,44476.45,Equipe Elétrica
+OM-100338,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Sensor,Alta,Concluída,2025-02-22,2025-03-06,1.15,2.68,17046.23,Equipe Elétrica
+OM-100339,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-01-05,2025-01-08,2.44,5.57,1563.7,Equipe Elétrica
+OM-100340,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Motor,Alta,Em andamento,2025-12-18,,12.3,,4631.61,Equipe Mecânica
+OM-100341,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Concluída,2025-06-29,2025-07-03,3.85,5.4,2721.68,Equipe Mecânica
+OM-100342,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Baixa,Aguardando parada,2025-11-04,,2.43,,6298.07,Equipe Mecânica
+OM-100343,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Baixa,Concluída,2025-06-04,2025-06-07,0,5.05,775.25,Terceirizada
+OM-100344,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Alta,Concluída,2025-05-03,2025-05-12,1.98,6.23,1168.13,Equipe Mecânica
+OM-100345,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Inspeção,—,Média,Concluída,2025-03-09,2025-03-15,0,6.79,1283.15,Equipe Elétrica
+OM-100346,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Alta,Concluída,2025-02-07,2025-02-07,0.07,2.54,820.0,Terceirizada
+OM-100347,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Lubrificação,Alta,Aguardando material,2025-12-31,,9.24,,19522.03,Equipe Elétrica
+OM-100348,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Correia,Baixa,Concluída,2025-02-10,2025-02-16,4.8,9.32,9781.33,Equipe Mecânica
+OM-100349,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Baixa,Concluída,2025-05-03,2025-05-10,0.23,3.99,963.84,Equipe Mecânica
+OM-100350,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Alta,Aguardando parada,2025-12-03,,0.7,,397.52,Equipe Mecânica
+OM-100351,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-06-27,2025-06-29,2.09,8.0,6329.0,Equipe Elétrica
+OM-100352,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-05-18,2025-05-23,2.93,10.18,1209.04,Equipe Instrumentação
+OM-100353,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Desalinhamento,Média,Aguardando material,2025-12-31,,6.43,,22729.72,Equipe Mecânica
+OM-100354,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preditiva,—,Baixa,Concluída,2025-03-27,2025-03-28,0,2.41,1229.53,Equipe Mecânica
+OM-100355,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-01-02,2025-01-09,0.18,2.51,6944.55,Terceirizada
+OM-100356,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Lubrificação,Média,Concluída,2025-01-19,2025-01-22,5.33,7.51,41196.49,Equipe Instrumentação
+OM-100357,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preditiva,—,Alta,Concluída,2025-10-20,2025-10-20,0,4.27,1243.86,Equipe Elétrica
+OM-100358,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Média,Concluída,2025-01-24,2025-01-28,3.82,7.81,830.73,Equipe Instrumentação
+OM-100359,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-01-05,2025-01-16,1.48,7.86,2545.28,Equipe Elétrica
+OM-100360,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Alta,Concluída,2025-09-10,2025-09-13,37.18,43.38,35094.16,Equipe Mecânica
+OM-100361,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Rolamento,Baixa,Concluída,2025-04-30,2025-04-30,5.18,12.81,28908.63,Terceirizada
+OM-100362,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Concluída,2025-06-07,2025-06-14,0.42,2.71,4379.57,Equipe Elétrica
+OM-100363,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Desalinhamento,Média,Concluída,2025-01-23,2025-01-28,15.75,19.35,40460.11,Equipe Mecânica
+OM-100364,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Desgaste,Baixa,Concluída,2025-03-10,2025-03-16,6.58,11.34,18230.33,Equipe Elétrica
+OM-100365,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Estrutura,Alta,Concluída,2025-06-11,2025-06-15,16.13,19.02,18168.51,Equipe Mecânica
+OM-100366,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Elétrica,Alta,Concluída,2025-10-27,2025-11-02,1.19,5.19,5470.07,Equipe Instrumentação
+OM-100367,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Motor,Média,Concluída,2025-06-07,2025-06-17,4.23,5.91,38479.71,Equipe Mecânica
+OM-100368,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preditiva,—,Média,Concluída,2025-06-17,2025-06-22,0,5.83,615.31,Equipe Mecânica
+OM-100369,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Elétrica,Alta,Concluída,2025-03-31,2025-04-08,0.69,5.36,18674.14,Equipe Mecânica
+OM-100370,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Vazamento,Média,Concluída,2025-03-13,2025-03-19,1.28,2.76,3525.78,Equipe Mecânica
+OM-100371,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Alta,Concluída,2025-02-08,2025-02-15,0.09,7.36,796.43,Equipe Mecânica
+OM-100372,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preditiva,—,Alta,Concluída,2025-06-19,2025-06-19,0,7.57,543.08,Terceirizada
+OM-100373,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Concluída,2025-09-12,2025-09-15,0.12,1.92,5560.74,Equipe Instrumentação
+OM-100374,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Vazamento,Média,Concluída,2025-03-18,2025-03-25,0.71,6.06,28167.6,Terceirizada
+OM-100375,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-07-16,2025-07-28,1.39,3.76,9616.04,Equipe Mecânica
+OM-100376,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-07-03,2025-07-12,1.92,5.0,6317.05,Equipe Instrumentação
+OM-100377,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Sensor,Baixa,Concluída,2025-01-14,2025-01-21,2.8,3.74,10480.69,Equipe Instrumentação
+OM-100378,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-04-30,2025-05-04,3.9,9.33,1071.03,Equipe Mecânica
+OM-100379,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Média,Concluída,2025-04-23,2025-04-29,0,7.87,1811.94,Equipe Elétrica
+OM-100380,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Desgaste,Média,Concluída,2025-06-12,2025-06-23,10.35,11.06,31635.09,Equipe Elétrica
+OM-100381,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Inspeção,—,Alta,Concluída,2025-09-10,2025-09-10,0,1.82,1717.95,Equipe Mecânica
+OM-100382,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Alta,Concluída,2025-01-11,2025-01-14,2.11,9.49,305.26,Equipe Instrumentação
+OM-100383,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Correia,Média,Concluída,2025-06-15,2025-06-23,0.87,7.18,7328.87,Equipe Mecânica
+OM-100384,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Média,Em andamento,2025-12-06,,2.34,,2891.52,Equipe Elétrica
+OM-100385,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-08-12,2025-08-14,3.17,8.54,7697.1,Equipe Instrumentação
+OM-100386,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-03-31,2025-04-02,1.51,4.22,5951.76,Equipe Mecânica
+OM-100387,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Alta,Concluída,2025-07-20,2025-07-29,0,6.28,2582.12,Equipe Elétrica
+OM-100388,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Elétrica,Alta,Concluída,2025-11-10,2025-11-21,6.62,8.17,5401.67,Equipe Elétrica
+OM-100389,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Inspeção,—,Baixa,Concluída,2025-03-27,2025-04-07,0,7.72,1981.32,Equipe Instrumentação
+OM-100390,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Sensor,Alta,Concluída,2025-04-18,2025-04-29,2.22,8.62,3796.53,Equipe Mecânica
+OM-100391,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Elétrica,Baixa,Concluída,2025-08-03,2025-08-08,21.36,28.47,39897.2,Terceirizada
+OM-100392,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preditiva,—,Média,Concluída,2025-10-23,2025-10-25,0,5.65,2022.71,Equipe Mecânica
+OM-100393,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Alta,Concluída,2025-05-31,2025-06-01,0,2.46,256.22,Equipe Instrumentação
+OM-100394,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preditiva,—,Média,Concluída,2025-03-24,2025-03-25,0,4.6,2249.56,Terceirizada
+OM-100395,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Rolamento,Alta,Concluída,2025-12-01,2025-12-04,6.11,7.37,19991.66,Terceirizada
+OM-100396,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-10-04,2025-10-04,1.06,3.34,2467.73,Terceirizada
+OM-100397,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Desgaste,Alta,Concluída,2025-01-02,2025-01-03,3.85,7.95,13819.09,Equipe Elétrica
+OM-100398,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-02-11,2025-02-18,1.89,8.28,1189.42,Equipe Instrumentação
+OM-100399,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-07-18,2025-07-25,0.74,4.01,7118.29,Equipe Instrumentação
+OM-100400,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Concluída,2025-04-26,2025-05-07,3.35,4.98,4644.7,Equipe Mecânica
+OM-100401,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-10-05,2025-10-05,1.66,3.87,6124.72,Terceirizada
+OM-100402,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Baixa,Concluída,2025-09-01,2025-09-07,2.29,5.03,2114.44,Equipe Mecânica
+OM-100403,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Média,Concluída,2025-09-22,2025-09-23,3.2,8.35,5517.02,Equipe Elétrica
+OM-100404,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Inspeção,—,Média,Concluída,2025-04-09,2025-04-19,0,3.68,553.32,Equipe Elétrica
+OM-100405,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Concluída,2025-11-01,2025-11-02,1.03,8.39,7313.19,Terceirizada
+OM-100406,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Rolamento,Baixa,Concluída,2025-06-16,2025-06-25,12.15,18.55,23770.22,Terceirizada
+OM-100407,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Motor,Alta,Concluída,2025-03-17,2025-03-26,5.52,12.96,26554.33,Equipe Instrumentação
+OM-100408,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Baixa,Concluída,2025-06-26,2025-07-05,3.51,8.92,2333.85,Terceirizada
+OM-100409,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Lubrificação,Baixa,Concluída,2025-07-26,2025-07-31,1.43,2.22,27702.56,Equipe Elétrica
+OM-100410,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-05-18,2025-05-22,3.59,10.22,455.79,Equipe Instrumentação
+OM-100411,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Aguardando parada,2025-12-23,,0.39,,6990.53,Equipe Instrumentação
+OM-100412,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Motor,Média,Concluída,2025-06-14,2025-06-17,2.38,4.29,19221.35,Terceirizada
+OM-100413,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-07-11,2025-07-15,3.28,4.97,4267.58,Terceirizada
+OM-100414,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Alta,Concluída,2025-09-26,2025-09-29,3.52,5.47,522.9,Equipe Elétrica
+OM-100415,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-07-04,2025-07-12,2.82,9.5,2409.63,Equipe Mecânica
+OM-100416,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Elétrica,Média,Concluída,2025-07-10,2025-07-15,4.53,9.43,20517.77,Equipe Elétrica
+OM-100417,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Baixa,Concluída,2025-12-19,2025-12-21,0,3.4,998.19,Equipe Elétrica
+OM-100418,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Lubrificação,Baixa,Concluída,2025-04-26,2025-05-08,7.29,11.64,12693.49,Equipe Mecânica
+OM-100419,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Inspeção,—,Baixa,Concluída,2025-11-28,2025-12-02,0,0.56,1883.2,Equipe Instrumentação
+OM-100420,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Média,Concluída,2025-11-26,2025-12-01,0,3.32,1386.66,Equipe Instrumentação
+OM-100421,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Alta,Aguardando material,2025-12-13,,3.3,,3358.07,Equipe Mecânica
+OM-100422,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Inspeção,—,Média,Concluída,2025-07-11,2025-07-15,0,4.95,1772.08,Equipe Mecânica
+OM-100423,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Sensor,Média,Concluída,2025-05-22,2025-06-01,6.64,12.06,38877.93,Equipe Elétrica
+OM-100424,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-05-04,2025-05-13,3.6,10.12,6501.81,Equipe Instrumentação
+OM-100425,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Sensor,Média,Concluída,2025-01-14,2025-01-20,6.89,14.19,44888.13,Equipe Mecânica
+OM-100426,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Concluída,2025-10-20,2025-10-30,3.26,9.11,2942.39,Terceirizada
+OM-100427,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Inspeção,—,Baixa,Concluída,2025-07-03,2025-07-13,0,6.84,1620.48,Equipe Elétrica
+OM-100428,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-03-07,2025-03-09,8.6,14.82,32853.25,Equipe Instrumentação
+OM-100429,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Lubrificação,Média,Concluída,2025-07-01,2025-07-06,2.02,8.43,39317.3,Equipe Instrumentação
+OM-100430,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Desgaste,Alta,Concluída,2025-03-02,2025-03-11,4.32,9.17,39094.59,Terceirizada
+OM-100431,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Sensor,Alta,Concluída,2025-03-03,2025-03-05,12.63,16.23,17669.78,Equipe Elétrica
+OM-100432,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Correia,Alta,Concluída,2025-10-19,2025-10-30,13.9,16.77,44409.9,Equipe Mecânica
+OM-100433,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Elétrica,Alta,Concluída,2025-04-01,2025-04-13,2.76,5.31,3364.2,Equipe Elétrica
+OM-100434,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Média,Concluída,2025-02-15,2025-02-21,0.52,4.24,3639.58,Terceirizada
+OM-100435,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Estrutura,Alta,Concluída,2025-04-13,2025-04-21,8.37,14.55,42793.03,Equipe Mecânica
+OM-100436,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Sensor,Baixa,Concluída,2025-05-08,2025-05-14,2.04,3.51,39562.74,Equipe Instrumentação
+OM-100437,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Desalinhamento,Média,Concluída,2025-01-24,2025-01-29,2.62,7.59,13654.59,Equipe Elétrica
+OM-100438,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Inspeção,—,Média,Concluída,2025-09-08,2025-09-20,0,1.91,1205.9,Equipe Mecânica
+OM-100439,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Desalinhamento,Baixa,Concluída,2025-03-09,2025-03-14,1.92,3.69,1768.57,Equipe Mecânica
+OM-100440,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preditiva,—,Alta,Concluída,2025-05-11,2025-05-20,0,5.17,2359.5,Equipe Mecânica
+OM-100441,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preditiva,—,Alta,Concluída,2025-01-25,2025-01-31,0,3.63,2131.3,Equipe Instrumentação
+OM-100442,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Alta,Concluída,2025-04-16,2025-04-26,2.78,5.54,5153.4,Equipe Instrumentação
+OM-100443,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Alta,Concluída,2025-03-12,2025-03-21,1.68,6.02,7219.39,Equipe Instrumentação
+OM-100444,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-09-12,2025-09-20,0.79,3.26,1838.07,Equipe Instrumentação
+OM-100445,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Vazamento,Média,Concluída,2025-03-24,2025-03-31,0.74,6.4,22738.88,Equipe Elétrica
+OM-100446,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Elétrica,Baixa,Concluída,2025-02-15,2025-02-16,14.74,16.36,37717.26,Equipe Mecânica
+OM-100447,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-05-12,2025-05-16,2.58,10.41,3816.98,Equipe Mecânica
+OM-100448,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preditiva,—,Média,Concluída,2025-01-21,2025-01-31,0,3.2,2586.3,Terceirizada
+OM-100449,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Correia,Baixa,Concluída,2025-01-24,2025-01-31,0.56,3.52,6917.03,Equipe Instrumentação
+OM-100450,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Média,Concluída,2025-07-10,2025-07-17,3.26,6.77,1708.09,Terceirizada
+OM-100451,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preditiva,—,Alta,Concluída,2025-08-04,2025-08-05,0,6.48,2016.77,Equipe Mecânica
+OM-100452,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Desgaste,Baixa,Concluída,2025-08-02,2025-08-04,15.03,20.62,22134.23,Terceirizada
+OM-100453,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Correia,Alta,Concluída,2025-01-15,2025-01-22,12.41,16.53,39693.8,Terceirizada
+OM-100454,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Baixa,Concluída,2025-05-14,2025-05-23,6.88,13.14,1346.32,Equipe Elétrica
+OM-100455,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preditiva,—,Média,Concluída,2025-09-23,2025-09-24,0,5.75,1664.69,Equipe Elétrica
+OM-100456,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Baixa,Aguardando parada,2025-12-13,,3.42,,37885.26,Equipe Mecânica
+OM-100457,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-03-22,2025-03-24,2.02,6.24,3913.52,Terceirizada
+OM-100458,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Lubrificação,Alta,Concluída,2025-05-23,2025-05-26,0.81,4.33,10643.63,Terceirizada
+OM-100459,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preditiva,—,Alta,Concluída,2025-08-18,2025-08-23,0,4.24,446.46,Terceirizada
+OM-100460,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-02-22,2025-02-23,1.61,6.23,575.91,Equipe Instrumentação
+OM-100461,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Alta,Concluída,2025-04-16,2025-04-16,2.62,5.68,3812.8,Terceirizada
+OM-100462,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Baixa,Aguardando material,2025-11-14,,1.89,,5360.19,Terceirizada
+OM-100463,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Sensor,Baixa,Concluída,2025-12-04,2025-12-09,0.51,5.12,16497.14,Equipe Mecânica
+OM-100464,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preditiva,—,Média,Concluída,2025-09-10,2025-09-21,0,5.88,593.26,Equipe Mecânica
+OM-100465,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Alta,Concluída,2025-04-07,2025-04-19,0.48,2.6,6861.9,Equipe Instrumentação
+OM-100466,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-01-24,2025-02-05,3.71,8.63,6748.49,Terceirizada
+OM-100467,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-09-16,2025-09-16,0.54,5.02,4140.98,Terceirizada
+OM-100468,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Baixa,Concluída,2025-09-18,2025-09-20,3.12,8.81,7308.4,Equipe Elétrica
+OM-100469,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Lubrificação,Média,Aguardando material,2025-11-04,,13.36,,23081.67,Equipe Elétrica
+OM-100470,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Correia,Baixa,Concluída,2025-06-25,2025-07-04,21.64,23.18,20815.78,Equipe Instrumentação
+OM-100471,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Alta,Concluída,2025-06-10,2025-06-13,2.85,8.09,7503.44,Equipe Instrumentação
+OM-100472,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Correia,Baixa,Concluída,2025-12-11,2025-12-22,24.39,28.67,29533.82,Equipe Instrumentação
+OM-100473,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Lubrificação,Média,Concluída,2025-06-30,2025-07-08,5.46,11.02,26560.04,Terceirizada
+OM-100474,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Rolamento,Alta,Concluída,2025-02-24,2025-03-08,0.65,2.65,7223.44,Equipe Instrumentação
+OM-100475,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Desalinhamento,Alta,Concluída,2025-02-01,2025-02-08,7.54,8.28,13845.21,Equipe Elétrica
+OM-100476,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-07-19,2025-07-23,0.95,7.44,6339.17,Equipe Mecânica
+OM-100477,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Estrutura,Alta,Concluída,2025-08-02,2025-08-02,19.34,27.08,43931.36,Equipe Instrumentação
+OM-100478,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-08-15,2025-08-25,3.32,9.1,7318.45,Equipe Elétrica
+OM-100479,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Alta,Concluída,2025-04-10,2025-04-12,1.18,6.8,1666.18,Equipe Mecânica
+OM-100480,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Desgaste,Média,Concluída,2025-05-23,2025-05-23,5.38,12.23,6548.94,Terceirizada
+OM-100481,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Inspeção,—,Baixa,Concluída,2025-01-21,2025-01-21,0,2.92,630.37,Equipe Instrumentação
+OM-100482,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Alta,Concluída,2025-10-09,2025-10-12,1.43,4.31,6337.04,Equipe Mecânica
+OM-100483,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-08-01,2025-08-04,2.17,5.29,3406.31,Equipe Instrumentação
+OM-100484,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Elétrica,Baixa,Concluída,2025-04-22,2025-05-04,18.51,26.48,28128.0,Equipe Mecânica
+OM-100485,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-08-17,2025-08-20,0.96,8.35,5245.44,Equipe Instrumentação
+OM-100486,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Inspeção,—,Alta,Concluída,2025-02-28,2025-03-04,0,4.55,1280.45,Equipe Instrumentação
+OM-100487,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preditiva,—,Alta,Concluída,2025-08-17,2025-08-27,0,2.72,1563.05,Equipe Instrumentação
+OM-100488,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Desalinhamento,Alta,Concluída,2025-02-19,2025-03-01,1.6,6.1,43067.41,Equipe Elétrica
+OM-100489,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-04-20,2025-04-28,3.46,4.74,3566.41,Terceirizada
+OM-100490,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preditiva,—,Baixa,Concluída,2025-02-06,2025-02-13,0,1.65,2291.29,Equipe Instrumentação
+OM-100491,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Motor,Média,Concluída,2025-01-28,2025-01-31,1.68,6.49,11934.33,Terceirizada
+OM-100492,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Alta,Concluída,2025-07-27,2025-08-04,1.73,7.28,430.06,Equipe Mecânica
+OM-100493,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Média,Concluída,2025-01-24,2025-01-25,2.8,10.26,858.94,Equipe Instrumentação
+OM-100494,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Rolamento,Alta,Concluída,2025-08-13,2025-08-21,3.38,7.43,37137.81,Equipe Elétrica
+OM-100495,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Sensor,Baixa,Concluída,2025-10-07,2025-10-19,2.6,8.18,28824.82,Equipe Instrumentação
+OM-100496,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Baixa,Concluída,2025-10-12,2025-10-18,0.57,5.37,621.65,Equipe Mecânica
+OM-100497,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Desalinhamento,Alta,Concluída,2025-06-26,2025-06-28,1.93,3.5,40828.76,Equipe Instrumentação
+OM-100498,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Desalinhamento,Média,Aguardando material,2025-12-10,,11.97,,38431.34,Equipe Mecânica
+OM-100499,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Média,Concluída,2025-05-09,2025-05-14,0.39,4.54,5887.04,Equipe Elétrica
+OM-100500,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-02-21,2025-02-28,1.14,3.09,837.53,Equipe Instrumentação
+OM-100501,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Aguardando material,2025-12-22,,0.61,,4664.84,Terceirizada
+OM-100502,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Lubrificação,Alta,Concluída,2025-05-07,2025-05-12,9.74,12.32,32279.2,Equipe Instrumentação
+OM-100503,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Baixa,Concluída,2025-08-17,2025-08-19,1.43,6.07,2652.13,Equipe Mecânica
+OM-100504,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Motor,Baixa,Concluída,2025-03-13,2025-03-13,13.81,19.77,9482.29,Equipe Mecânica
+OM-100505,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Baixa,Concluída,2025-07-27,2025-07-31,3.08,3.85,1938.26,Terceirizada
+OM-100506,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-07-07,2025-07-11,1.57,6.49,7164.07,Terceirizada
+OM-100507,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Baixa,Concluída,2025-07-23,2025-08-04,1.46,3.75,381.56,Equipe Elétrica
+OM-100508,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Baixa,Concluída,2025-08-17,2025-08-19,0.64,5.38,4660.95,Terceirizada
+OM-100509,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Vazamento,Baixa,Concluída,2025-09-07,2025-09-10,2.08,2.9,12484.58,Equipe Instrumentação
+OM-100510,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-08-21,2025-08-22,3.53,8.89,607.27,Equipe Instrumentação
+OM-100511,EQ-014,Transformador TR-01,Elétrica,Planta C,Preventiva,—,Baixa,Concluída,2025-10-24,2025-10-29,2.18,7.58,1638.64,Equipe Mecânica
+OM-100512,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Estrutura,Baixa,Concluída,2025-04-25,2025-05-02,4.86,9.01,16398.09,Equipe Mecânica
+OM-100513,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preditiva,—,Média,Concluída,2025-08-14,2025-08-24,0,1.08,663.7,Equipe Elétrica
+OM-100514,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Vazamento,Baixa,Concluída,2025-07-05,2025-07-10,6.03,9.64,36909.41,Equipe Mecânica
+OM-100515,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Alta,Concluída,2025-09-03,2025-09-03,0.84,7.59,1541.6,Equipe Mecânica
+OM-100516,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Alta,Concluída,2025-03-24,2025-03-26,0.54,7.72,4247.35,Equipe Elétrica
+OM-100517,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Inspeção,—,Baixa,Concluída,2025-09-22,2025-10-01,0,5.0,2883.07,Equipe Mecânica
+OM-100518,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Média,Concluída,2025-12-05,2025-12-12,3.79,8.84,1967.77,Equipe Elétrica
+OM-100519,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preditiva,—,Baixa,Concluída,2025-11-04,2025-11-06,0,6.65,2424.92,Equipe Instrumentação
+OM-100520,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-06-25,2025-07-01,3.69,4.71,4893.31,Equipe Elétrica
+OM-100521,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Lubrificação,Alta,Concluída,2025-09-25,2025-10-04,12.28,18.98,23092.69,Equipe Elétrica
+OM-100522,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Inspeção,—,Alta,Concluída,2025-11-04,2025-11-16,0,4.49,2657.71,Equipe Mecânica
+OM-100523,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Baixa,Aguardando material,2025-11-05,,3.31,,7206.66,Terceirizada
+OM-100524,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Elétrica,Média,Concluída,2025-01-23,2025-01-29,7.68,14.1,19759.87,Equipe Mecânica
+OM-100525,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Motor,Média,Concluída,2025-09-02,2025-09-10,9.21,11.83,41025.77,Equipe Instrumentação
+OM-100526,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Rolamento,Baixa,Concluída,2025-01-04,2025-01-07,5.68,8.99,6008.02,Equipe Instrumentação
+OM-100527,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Sensor,Baixa,Concluída,2025-03-21,2025-03-27,3.83,10.74,26673.36,Equipe Instrumentação
+OM-100528,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Desalinhamento,Média,Em andamento,2025-12-15,,8.94,,19064.68,Equipe Elétrica
+OM-100529,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-09-05,2025-09-16,1.02,4.1,2661.23,Equipe Elétrica
+OM-100530,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Alta,Concluída,2025-03-02,2025-03-13,0,3.85,2293.88,Equipe Mecânica
+OM-100531,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Alta,Concluída,2025-06-23,2025-06-23,3.2,8.83,5028.0,Terceirizada
+OM-100532,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Desgaste,Média,Concluída,2025-02-16,2025-02-17,10.9,14.67,21647.75,Equipe Elétrica
+OM-100533,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Lubrificação,Média,Concluída,2025-01-20,2025-01-28,8.23,13.33,41936.28,Equipe Mecânica
+OM-100534,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Alta,Em andamento,2025-11-24,,0,,1429.12,Equipe Instrumentação
+OM-100535,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Correia,Baixa,Aguardando material,2025-11-03,,4.85,,11039.86,Equipe Mecânica
+OM-100536,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Sensor,Baixa,Concluída,2025-01-01,2025-01-06,22.79,29.14,4638.45,Terceirizada
+OM-100537,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-09-23,2025-10-01,0.06,7.45,5717.89,Equipe Instrumentação
+OM-100538,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Inspeção,—,Média,Concluída,2025-05-22,2025-05-29,0,7.72,833.63,Equipe Mecânica
+OM-100539,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Sensor,Baixa,Concluída,2025-09-17,2025-09-18,1.18,4.23,3999.46,Equipe Instrumentação
+OM-100540,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preventiva,—,Alta,Concluída,2025-10-22,2025-10-29,1.0,4.33,3709.32,Equipe Instrumentação
+OM-100541,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Alta,Concluída,2025-08-24,2025-08-28,3.59,7.7,6937.58,Terceirizada
+OM-100542,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-04-23,2025-04-28,2.71,5.58,2070.46,Equipe Mecânica
+OM-100543,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preditiva,—,Média,Concluída,2025-05-08,2025-05-19,0,3.49,1004.41,Equipe Mecânica
+OM-100544,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Inspeção,—,Média,Concluída,2025-09-01,2025-09-10,0,2.14,1078.84,Equipe Elétrica
+OM-100545,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-04-08,2025-04-12,2.0,8.02,1837.43,Equipe Elétrica
+OM-100546,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preditiva,—,Baixa,Concluída,2025-11-13,2025-11-14,0,1.3,636.79,Terceirizada
+OM-100547,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Estrutura,Baixa,Concluída,2025-10-05,2025-10-12,19.52,24.68,38282.07,Equipe Instrumentação
+OM-100548,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desgaste,Média,Concluída,2025-09-19,2025-09-27,2.47,3.93,10616.5,Terceirizada
+OM-100549,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Correia,Baixa,Concluída,2025-06-27,2025-06-28,3.5,7.43,31136.17,Terceirizada
+OM-100550,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Baixa,Concluída,2025-01-07,2025-01-12,2.7,3.96,3221.6,Equipe Instrumentação
+OM-100551,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-05-02,2025-05-04,1.08,4.15,7680.66,Terceirizada
+OM-100552,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-07-10,2025-07-12,3.23,5.08,18506.19,Equipe Elétrica
+OM-100553,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Lubrificação,Baixa,Concluída,2025-05-19,2025-05-31,10.28,12.25,25346.03,Equipe Elétrica
+OM-100554,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preditiva,—,Baixa,Concluída,2025-04-01,2025-04-11,0,1.51,1380.26,Equipe Instrumentação
+OM-100555,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preventiva,—,Alta,Concluída,2025-05-09,2025-05-20,2.25,5.74,4672.33,Equipe Mecânica
+OM-100556,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preditiva,—,Média,Concluída,2025-09-01,2025-09-12,0,1.22,2549.12,Equipe Instrumentação
+OM-100557,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Corretiva,Rolamento,Baixa,Concluída,2025-10-13,2025-10-18,16.62,20.21,12191.0,Equipe Elétrica
+OM-100558,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Aguardando material,2025-11-29,,0.7,,6308.38,Equipe Instrumentação
+OM-100559,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-08-17,2025-08-27,3.56,6.21,3234.25,Equipe Elétrica
+OM-100560,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preditiva,—,Alta,Concluída,2025-06-22,2025-06-28,0,5.09,1381.09,Equipe Mecânica
+OM-100561,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Sensor,Média,Concluída,2025-06-10,2025-06-16,2.79,7.83,13677.95,Terceirizada
+OM-100562,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Média,Concluída,2025-07-05,2025-07-12,0,4.41,2294.11,Equipe Elétrica
+OM-100563,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preditiva,—,Baixa,Concluída,2025-03-06,2025-03-17,0,5.47,2237.76,Equipe Mecânica
+OM-100564,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Elétrica,Média,Concluída,2025-02-22,2025-02-22,1.1,5.71,42206.28,Equipe Mecânica
+OM-100565,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Lubrificação,Baixa,Concluída,2025-03-21,2025-03-24,1.03,3.85,41976.26,Equipe Instrumentação
+OM-100566,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Média,Concluída,2025-03-09,2025-03-14,2.11,2.87,1613.68,Terceirizada
+OM-100567,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Inspeção,—,Baixa,Concluída,2025-10-04,2025-10-06,0,4.61,2817.6,Equipe Elétrica
+OM-100568,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Aguardando parada,2025-11-20,,2.54,,4642.68,Equipe Instrumentação
+OM-100569,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Sensor,Alta,Concluída,2025-10-04,2025-10-08,2.05,5.29,4758.29,Equipe Instrumentação
+OM-100570,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Rolamento,Média,Concluída,2025-03-11,2025-03-18,3.03,8.69,21538.55,Equipe Instrumentação
+OM-100571,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-05-30,2025-06-02,2.39,7.0,6435.11,Terceirizada
+OM-100572,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Motor,Média,Em andamento,2025-11-27,,11.08,,10550.19,Equipe Elétrica
+OM-100573,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Baixa,Aguardando parada,2025-11-10,,2.74,,2492.01,Equipe Instrumentação
+OM-100574,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Elétrica,Baixa,Concluída,2025-02-05,2025-02-09,1.71,6.84,13600.11,Terceirizada
+OM-100575,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Correia,Média,Concluída,2025-03-19,2025-03-23,0.81,8.6,24445.71,Equipe Elétrica
+OM-100576,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Elétrica,Média,Concluída,2025-01-05,2025-01-11,2.09,4.22,7460.22,Terceirizada
+OM-100577,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-01-17,2025-01-17,1.32,8.96,6795.31,Terceirizada
+OM-100578,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-04-03,2025-04-03,0.77,7.4,6779.85,Equipe Elétrica
+OM-100579,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Alta,Concluída,2025-08-15,2025-08-26,0.99,2.98,7957.92,Equipe Elétrica
+OM-100580,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Rolamento,Baixa,Concluída,2025-06-09,2025-06-17,17.01,23.1,7810.63,Equipe Mecânica
+OM-100581,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preventiva,—,Alta,Concluída,2025-06-02,2025-06-05,0.79,7.77,7133.9,Equipe Elétrica
+OM-100582,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Motor,Alta,Concluída,2025-01-08,2025-01-11,1.6,5.07,13003.62,Equipe Mecânica
+OM-100583,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Alta,Concluída,2025-09-01,2025-09-04,2.75,9.03,1493.44,Terceirizada
+OM-100584,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Preventiva,—,Média,Concluída,2025-06-23,2025-06-23,3.72,8.91,7976.69,Equipe Elétrica
+OM-100585,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-02-24,2025-03-08,0.5,8.36,2091.59,Equipe Instrumentação
+OM-100586,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Preditiva,—,Alta,Concluída,2025-04-09,2025-04-20,0,3.33,259.79,Equipe Instrumentação
+OM-100587,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Elétrica,Alta,Em andamento,2025-12-28,,5.41,,24788.85,Equipe Elétrica
+OM-100588,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Desalinhamento,Alta,Concluída,2025-08-28,2025-09-05,2.43,4.13,37545.65,Terceirizada
+OM-100589,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Preditiva,—,Baixa,Concluída,2025-10-05,2025-10-15,0,0.51,1227.92,Terceirizada
+OM-100590,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Corretiva,Desgaste,Alta,Concluída,2025-01-10,2025-01-21,6.3,8.59,16892.12,Terceirizada
+OM-100591,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-09-12,2025-09-18,3.06,5.68,1486.81,Equipe Instrumentação
+OM-100592,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Correia,Alta,Concluída,2025-12-04,2025-12-07,0.77,7.82,42250.74,Terceirizada
+OM-100593,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-10-20,2025-10-31,6.66,11.1,17976.07,Equipe Instrumentação
+OM-100594,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Vazamento,Baixa,Aguardando parada,2025-11-07,,0.94,,41915.33,Terceirizada
+OM-100595,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preditiva,—,Baixa,Concluída,2025-02-10,2025-02-15,0,5.29,1510.57,Terceirizada
+OM-100596,EQ-014,Transformador TR-01,Elétrica,Planta C,Corretiva,Rolamento,Alta,Concluída,2025-12-29,2026-01-02,10.91,16.92,12549.05,Equipe Elétrica
+OM-100597,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Desalinhamento,Baixa,Concluída,2025-04-29,2025-05-08,5.05,10.48,9174.15,Equipe Elétrica
+OM-100598,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Média,Concluída,2025-08-01,2025-08-11,2.98,7.8,6200.38,Terceirizada
+OM-100599,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Correia,Média,Concluída,2025-04-03,2025-04-12,5.29,9.79,23107.42,Equipe Instrumentação
+OM-100600,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Lubrificação,Baixa,Concluída,2025-06-16,2025-06-21,11.68,18.38,19025.57,Equipe Elétrica
+OM-100601,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Concluída,2025-07-12,2025-07-19,3.06,5.47,7431.33,Terceirizada
+OM-100602,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-05-26,2025-05-30,2.38,10.33,4285.59,Equipe Instrumentação
+OM-100603,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Sensor,Baixa,Concluída,2025-06-11,2025-06-19,0.63,8.02,37129.74,Equipe Elétrica
+OM-100604,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Desgaste,Média,Concluída,2025-07-02,2025-07-06,1.52,3.89,12512.48,Equipe Mecânica
+OM-100605,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Corretiva,Elétrica,Baixa,Concluída,2025-04-22,2025-05-03,8.45,10.25,32782.26,Equipe Mecânica
+OM-100606,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Média,Concluída,2025-01-20,2025-01-20,2.92,4.01,4737.38,Equipe Instrumentação
+OM-100607,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Preditiva,—,Alta,Concluída,2025-08-02,2025-08-14,0,1.4,2804.69,Equipe Mecânica
+OM-100608,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-07-15,2025-07-24,0.22,3.11,4337.75,Equipe Instrumentação
+OM-100609,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Baixa,Concluída,2025-03-20,2025-03-27,0.2,3.65,5933.16,Equipe Mecânica
+OM-100610,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Corretiva,Elétrica,Baixa,Concluída,2025-07-21,2025-07-21,1.46,6.25,15658.63,Terceirizada
+OM-100611,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Correia,Média,Concluída,2025-09-14,2025-09-17,3.92,8.03,31645.88,Terceirizada
+OM-100612,EQ-011,Britador Primário BP-01,Britagem,Planta B,Preventiva,—,Média,Concluída,2025-10-15,2025-10-16,2.46,4.81,5964.64,Terceirizada
+OM-100613,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Alta,Concluída,2025-10-22,2025-10-27,0.36,4.04,5472.46,Equipe Instrumentação
+OM-100614,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preventiva,—,Média,Concluída,2025-01-13,2025-01-25,3.08,6.2,1603.27,Equipe Elétrica
+OM-100615,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Motor,Alta,Concluída,2025-04-30,2025-04-30,1.84,3.18,17322.88,Equipe Elétrica
+OM-100616,EQ-014,Transformador TR-01,Elétrica,Planta C,Preditiva,—,Média,Concluída,2025-05-28,2025-05-29,0,5.7,238.45,Terceirizada
+OM-100617,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Baixa,Concluída,2025-04-18,2025-04-22,8.58,13.0,10164.89,Terceirizada
+OM-100618,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preventiva,—,Baixa,Concluída,2025-03-14,2025-03-24,2.78,6.1,5445.61,Equipe Mecânica
+OM-100619,EQ-005,Bomba Centrífuga BC-01,Utilidades,Planta A,Corretiva,Sensor,Alta,Concluída,2025-05-26,2025-06-05,1.84,2.74,31586.48,Equipe Mecânica
+OM-100620,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Preventiva,—,Média,Aguardando parada,2025-12-06,,1.44,,1130.76,Terceirizada
+OM-100621,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Inspeção,—,Média,Concluída,2025-09-18,2025-09-23,0,1.25,2934.51,Equipe Mecânica
+OM-100622,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Corretiva,Rolamento,Média,Concluída,2025-08-23,2025-08-31,5.44,7.8,32291.14,Equipe Instrumentação
+OM-100623,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Estrutura,Baixa,Concluída,2025-03-22,2025-03-25,0.61,5.8,31046.56,Equipe Instrumentação
+OM-100624,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Rolamento,Alta,Concluída,2025-05-12,2025-05-16,13.16,20.74,40155.77,Equipe Elétrica
+OM-100625,EQ-006,Bomba Centrífuga BC-02,Utilidades,Planta C,Preditiva,—,Baixa,Concluída,2025-12-03,2025-12-13,0,3.37,445.83,Equipe Elétrica
+OM-100626,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Desgaste,Alta,Concluída,2025-03-20,2025-03-28,3.84,6.81,14607.32,Equipe Elétrica
+OM-100627,EQ-011,Britador Primário BP-01,Britagem,Planta B,Corretiva,Correia,Baixa,Concluída,2025-10-05,2025-10-16,7.41,10.23,9742.11,Equipe Elétrica
+OM-100628,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Inspeção,—,Média,Concluída,2025-03-16,2025-03-18,0,4.74,2037.45,Equipe Mecânica
+OM-100629,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Preventiva,—,Média,Concluída,2025-03-02,2025-03-02,0.74,2.33,6764.32,Terceirizada
+OM-100630,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Motor,Alta,Aguardando parada,2025-11-23,,2.42,,35236.57,Equipe Elétrica
+OM-100631,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Alta,Aguardando material,2025-11-10,,1.07,,4666.23,Equipe Elétrica
+OM-100632,EQ-004,Moinho de Bolas MB-02,Moagem,Planta B,Preventiva,—,Média,Concluída,2025-07-03,2025-07-12,0.32,1.83,6304.66,Equipe Instrumentação
+OM-100633,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preditiva,—,Alta,Concluída,2025-09-09,2025-09-12,0,1.73,1526.77,Terceirizada
+OM-100634,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Inspeção,—,Alta,Concluída,2025-05-19,2025-05-29,0,2.17,2860.55,Equipe Elétrica
+OM-100635,EQ-002,Correia Transportadora CT-02,Transporte,Planta A,Corretiva,Estrutura,Média,Concluída,2025-08-13,2025-08-16,12.61,19.61,22455.48,Terceirizada
+OM-100636,EQ-013,Motor Elétrico ME-01,Elétrica,Planta A,Corretiva,Desgaste,Baixa,Concluída,2025-07-14,2025-07-22,8.14,13.09,18221.46,Equipe Mecânica
+OM-100637,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Vazamento,Baixa,Concluída,2025-08-22,2025-08-28,11.03,15.42,2674.78,Equipe Mecânica
+OM-100638,EQ-009,Ventilador Industrial VI-01,Processo,Planta A,Corretiva,Sensor,Média,Concluída,2025-11-19,2025-11-23,1.76,8.06,20228.28,Equipe Elétrica
+OM-100639,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Elétrica,Alta,Concluída,2025-01-28,2025-02-04,7.53,14.25,40742.46,Equipe Mecânica
+OM-100640,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Média,Aguardando material,2025-12-23,,0.54,,3484.41,Equipe Mecânica
+OM-100641,EQ-003,Moinho de Bolas MB-01,Moagem,Planta B,Preventiva,—,Baixa,Concluída,2025-12-31,2026-01-10,3.53,6.46,994.38,Equipe Elétrica
+OM-100642,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Baixa,Concluída,2025-02-16,2025-02-24,0.46,3.68,3760.37,Terceirizada
+OM-100643,EQ-012,Peneira Vibratória PV-01,Britagem,Planta B,Preventiva,—,Alta,Concluída,2025-09-19,2025-09-19,2.45,7.08,1531.23,Equipe Instrumentação
+OM-100644,EQ-010,Ponte Rolante PR-01,Movimentação,Planta C,Preditiva,—,Baixa,Concluída,2025-03-18,2025-03-30,0,1.58,653.95,Equipe Mecânica
+OM-100645,EQ-007,Compressor de Ar CA-01,Utilidades,Planta C,Corretiva,Correia,Baixa,Concluída,2025-08-17,2025-08-17,2.54,10.24,8786.76,Equipe Instrumentação
+OM-100646,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Preventiva,—,Alta,Concluída,2025-09-13,2025-09-16,2.17,9.29,344.28,Terceirizada
+OM-100647,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Corretiva,Desalinhamento,Baixa,Concluída,2025-02-10,2025-02-20,6.02,8.61,1090.53,Equipe Elétrica
+OM-100648,EQ-001,Correia Transportadora CT-01,Transporte,Planta A,Corretiva,Rolamento,Média,Concluída,2025-01-29,2025-02-07,6.86,12.36,2423.07,Equipe Instrumentação
+OM-100649,EQ-015,Empilhadeira EM-01,Movimentação,Planta A,Corretiva,Sensor,Baixa,Concluída,2025-02-25,2025-03-08,3.74,8.82,8678.58,Equipe Elétrica
+OM-100650,EQ-008,Forno Rotativo FR-01,Processo,Planta B,Preventiva,—,Média,Concluída,2025-07-04,2025-07-09,3.73,6.47,1017.07,Equipe Mecânica
