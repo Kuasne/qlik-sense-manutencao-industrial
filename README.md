@@ -9,11 +9,11 @@ Projeto profissional de portfólio em **Qlik Sense**, simulando ordens de manute
 
 > Dados 100% fictícios (650 ordens, 2025), gerados para estudo. Nenhum dado real de empresa.
 
+## Dashboard
+![Tela atual do dashboard Qlik Sense de Manutenção Industrial](docs/dashboard.png)
+
 ## Autor
 **Lorenzo Gabriel Almeida Silva** — TI / sustentação SAP (PM, QM e PP), SQL, Excel avançado e Qlik Sense. Administração (UBM, 2019–2022), Engenharia de Software em curso (UNIFAA, 2024–2027). Barra Mansa/RJ, disponibilidade para mudança.
-
-## Dashboard
-![Dashboard de Manutenção Industrial](docs/dashboard.svg)
 
 ## Insights (dados do projeto)
 - **R$ 7,54 milhões** de custo total e **2.223 horas** de parada em 650 ordens.
@@ -68,7 +68,8 @@ erDiagram
 ├── PONTOS_DE_ENTREVISTA.md     apresentação do projeto
 ├── tema/tema_lorenzo_qlik.json tema customizado Qlik Sense
 ├── expressoes/MASTER_ITEMS.md  variáveis + Set Analysis avançado
-├── docs/dashboard.svg          screenshot do dashboard
+├── docs/dashboard.png          foto atual da tela do dashboard
+├── docs/dashboard.svg          versão vetorial do dashboard
 ├── docs/LAYOUT_ABAS.md         layout detalhado das 5 abas
 ├── dados/ordens_manutencao.csv 650 ordens fictícias
 └── script/load_script.qvs      script de carga comentado
