@@ -1,0 +1,86 @@
+{
+  "_inherit": true,
+  "_variables": {
+    "@TextColor": "#12363e",
+    "@TitleColor": "#0b1f24",
+    "@Accent": "#0e7490",
+    "@Positive": "#0f766e",
+    "@Negative": "#be123c"
+  },
+  "color": {
+    "primary": "#0e7490",
+    "secondary": "#12363e",
+    "error": "#be123c",
+    "warning": "#d97706",
+    "success": "#0f766e"
+  },
+  "dataColors": {
+    "primaryColor": "#0e7490",
+    "othersColor": "#94a3b8",
+    "nullColor": "#cbd5e1",
+    "palettes": {
+      "data": [
+        {
+          "name": "Lorenzo Industrial",
+          "translation": "Lorenzo Industrial",
+          "propertyValue": "lorenzo-industrial",
+          "type": "row",
+          "scale": [
+            "#0e7490",
+            "#2dd4bf",
+            "#f97316",
+            "#38bdf8",
+            "#a78bfa",
+            "#fb7185",
+            "#facc15",
+            "#64748b"
+          ]
+        }
+      ],
+      "ui": [
+        {
+          "name": "Lorenzo UI",
+          "translation": "Lorenzo UI",
+          "propertyValue": "lorenzo-ui",
+          "colors": [
+            "#0b1f24",
+            "#12363e",
+            "#0e7490",
+            "#2dd4bf",
+            "#f8fafc"
+          ]
+        }
+      ]
+    }
+  },
+  "object": {
+    "title": {
+      "main": {
+        "fontSize": "16px",
+        "color": "#0b1f24",
+        "fontFamily": "Arial"
+      },
+      "subTitle": {
+        "fontSize": "12px",
+        "color": "#475569"
+      }
+    },
+    "label": {
+      "name": {
+        "fontSize": "12px",
+        "color": "#334155"
+      }
+    }
+  },
+  "sheet": {
+    "title": {
+      "fontSize": "22px",
+      "color": "#0b1f24",
+      "fontFamily": "Arial"
+    },
+    "background": {
+      "color": "#f1f5f9"
+    }
+  },
+  "fontFamily": "Arial, sans-serif"
+}

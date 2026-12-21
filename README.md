@@ -1,51 +1,84 @@
 # Dashboard de Manutenção Industrial — Qlik Sense
 
-Projeto prático de portfólio em **Qlik Sense**, simulando a análise de ordens de manutenção de uma planta industrial — o mesmo tipo de dado que nasce no módulo **SAP PM** (Plant Maintenance).
+![Qlik Sense](https://img.shields.io/badge/Qlik%20Sense-Dashboard-0e7490)
+![SAP PM](https://img.shields.io/badge/SAP-PM%20%7C%20QM%20%7C%20PP-12363e)
+![SQL](https://img.shields.io/badge/SQL-Set%20Analysis-2dd4bf)
+![Status](https://img.shields.io/badge/Portf%C3%B3lio-Lorenzo%20Almeida-f97316)
 
-> ⚠️ **Dados 100% fictícios**, gerados para estudo. Nenhum dado real de empresa foi usado.
+Projeto profissional de portfólio em **Qlik Sense**, simulando ordens de manutenção industrial no padrão de dados do **SAP PM**. Tema customizado, master items com Set Analysis, 5 abas executivas e modelo associativo completo.
+
+> Dados 100% fictícios (650 ordens, 2025), gerados para estudo. Nenhum dado real de empresa.
 
 ## Autor
-**Lorenzo Gabriel Almeida Silva** — profissional de TI com atuação em sustentação SAP (PM, QM e PP), SQL, Excel avançado e Qlik Sense. Graduado em Administração (UBM) e cursando Engenharia de Software (UNIFAA).
+**Lorenzo Gabriel Almeida Silva** — TI / sustentação SAP (PM, QM e PP), SQL, Excel avançado e Qlik Sense. Administração (UBM, 2019–2022), Engenharia de Software em curso (UNIFAA, 2024–2027). Barra Mansa/RJ, disponibilidade para mudança.
 
-## O problema
-Gestores de manutenção precisam responder rápido:
-- Quais equipamentos mais param a planta? (Pareto de downtime)
-- Qual o tempo médio entre falhas (MTBF) e de reparo (MTTR)?
-- Quanto custa manter cada equipamento/área?
-- Como está o backlog de ordens abertas?
+## Dashboard
+![Dashboard de Manutenção Industrial](docs/dashboard.svg)
 
-## O que o dashboard mostra
-1. **Visão Executiva** — KPIs: ordens abertas/fechadas, custo total, horas de parada, MTBF, MTTR, % corretiva x preventiva.
-2. **Confiabilidade** — MTBF/MTTR por equipamento e área, tendência mensal de falhas.
-3. **Custos** — custo por equipamento, área, tipo de ordem e equipe; top 10 equipamentos mais caros.
-4. **Backlog e Priorização** — ordens abertas por prioridade, idade do backlog, aguardando material/parada.
-5. **Pareto de Paradas** — tipos de falha que concentram as horas de parada (regra 80/20).
+## Insights (dados do projeto)
+- **R$ 7,54 milhões** de custo total e **2.223 horas** de parada em 650 ordens.
+- **43% corretiva × 38% preventiva** — acima da meta de 30% corretiva: oportunidade de migrar para preventiva/preditiva.
+- **MTTR de 7,7 h** e **backlog de 56 ordens** abertas.
+- Pareto de equipamentos: **Moinho de Bolas MB-02 (230 h)**, Forno Rotativo FR-01 (185 h) e Britador Primário BP-01 (184 h) lideram o downtime.
+- Falhas mais frequentes: elétrica, sensor e lubrificação — foco do plano preventivo.
 
-## Estrutura do repositório
-```
-projeto-qlik-sense-manutencao/
-├── README.md                  ← este arquivo
-├── GUIA_DE_CONSTRUCAO.md      ← passo a passo no Qlik Sense Desktop/Cloud
-├── MEDIDAS_E_DIMENSOES.md     ← medidas mestras e dimensões com expressões
-├── PONTOS_DE_ENTREVISTA.md    ← como apresentar o projeto em entrevista
-├── dados/
-│   └── ordens_manutencao.csv  ← 650 ordens fictícias (2025)
-└── script/
-    └── load_script.qvs        ← script de carga comentado
-```
+## As 5 abas
+1. **Visão Executiva** — KPIs, custo por área, tendência mensal
+2. **Confiabilidade** — MTBF/MTTR por equipamento, dispersão
+3. **Custos** — top equipamentos, custo por equipe/área, treemap
+4. **Backlog e Priorização** — idade, criticidade, tabela acionável
+5. **Pareto de Paradas** — 80/20 por tipo de falha
+
+Especificação completa de layout, filtros e drill-down: [`docs/LAYOUT_ABAS.md`](docs/LAYOUT_ABAS.md)
 
 ## Modelo de dados
-Tabela fato `Ordens` (650 linhas) + calendário derivado da data de abertura.
-Campos: ordem, equipamento, área, planta, tipo de ordem, tipo de falha, prioridade, status, datas de abertura/fechamento, horas de parada, horas de reparo, custo (R$) e equipe responsável.
+```mermaid
+erDiagram
+    ORDENS ||--o{ CALENDARIO : "data_abertura"
+    ORDENS {
+        string ordem_id PK
+        string equipamento
+        string area
+        string planta
+        string tipo_ordem
+        string tipo_falha
+        string prioridade
+        string status
+        date data_abertura
+        date data_fechamento
+        float horas_parada
+        float horas_reparo
+        float custo_brl
+        string equipe
+    }
+    CALENDARIO {
+        date data_abertura PK
+        int ano
+        int mes
+        string ano_mes
+        string trimestre
+    }
+```
+
+## Estrutura
+```
+├── README.md
+├── GUIA_DE_CONSTRUCAO.md       passo a passo no Qlik Sense
+├── MEDIDAS_E_DIMENSOES.md      medidas base
+├── PONTOS_DE_ENTREVISTA.md     apresentação do projeto
+├── tema/tema_lorenzo_qlik.json tema customizado Qlik Sense
+├── expressoes/MASTER_ITEMS.md  variáveis + Set Analysis avançado
+├── docs/dashboard.svg          screenshot do dashboard
+├── docs/LAYOUT_ABAS.md         layout detalhado das 5 abas
+├── dados/ordens_manutencao.csv 650 ordens fictícias
+└── script/load_script.qvs      script de carga comentado
+```
 
 ## Como rodar
-1. Abra o Qlik Sense Desktop ou o Qlik Cloud e crie um app novo.
-2. No Editor de Carga de Dados, cole o conteúdo de `script/load_script.qvs` ajustando o caminho do CSV.
-3. Carregue os dados e monte as pastas seguindo `GUIA_DE_CONSTRUCAO.md`.
+1. Crie um app no Qlik Sense Desktop/Cloud.
+2. Cole `script/load_script.qvs` no Editor de Carga ajustando o caminho do CSV e recarregue.
+3. Importe o tema em `tema/`, crie os master items de `expressoes/MASTER_ITEMS.md`.
+4. Monte as 5 abas seguindo `docs/LAYOUT_ABAS.md` e `GUIA_DE_CONSTRUCAO.md`.
 
 ## Conceitos demonstrados
-- Script de carga com campos calculados e calendário mestre
-- Medidas mestras com Set Analysis
-- KPIs de manutenção: MTBF, MTTR, backlog, Pareto
-- Filtros associativos e drill-down por área → equipamento
-- Storytelling de dados para gestão industrial
+Script de carga e calendário mestre · Set Analysis e variáveis · MTBF/MTTR/backlog/Pareto · tema customizado · drill-down associativo · storytelling executivo para gestão industrial.
